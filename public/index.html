@@ -1,0 +1,349 @@
+<!doctype html><html lang="he" dir="rtl" data-theme="auto"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ברלין"><meta name="theme-color" content="#5c1622">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
+<title>🎄 ברלין 🇩🇪 | המלווה שלנו לטיול</title>
+<style>
+:root{--bg:#f4f0ea;--card:#fff;--ink:#2a1a1c;--muted:#6f5f5f;--line:#e6dcd4;--brand:#6d1a28;--brand2:#9b2f3a;--gold:#d8a34a;
+--soft:#f7e9e4;--surface:#faf6f1;--shadow:0 8px 26px #2a1a1c10;color-scheme:light}
+[data-theme=dark]{--bg:#121216;--card:#1c1c22;--ink:#f3ece4;--muted:#b3a6a0;--line:#2e2c33;--brand:#e3a1a8;--brand2:#f0b9a0;--soft:#2a2026;--surface:#18181d;--shadow:0 8px 26px #0006;color-scheme:dark}
+@media (prefers-color-scheme:dark){[data-theme=auto]{--bg:#121216;--card:#1c1c22;--ink:#f3ece4;--muted:#b3a6a0;--line:#2e2c33;--brand:#e3a1a8;--brand2:#f0b9a0;--soft:#2a2026;--surface:#18181d;--shadow:0 8px 26px #0006;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,"Segoe UI",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+a{color:inherit}button{font:inherit}bdi{unicode-bidi:isolate}
+.wrap{width:min(720px,100%);margin:auto;padding:calc(14px + env(safe-area-inset-top)) 16px calc(112px + env(safe-area-inset-bottom))}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between;padding:12px 4px 4px}
+.eyebrow{font-size:13px;font-weight:750;color:var(--brand2);letter-spacing:.06em;margin-bottom:4px}
+h1{font-size:clamp(32px,9vw,46px);line-height:1.03;margin:0;letter-spacing:-.035em;font-weight:900}
+.sub{margin:6px 0 0;color:var(--muted);font-size:14px}
+.actions{display:flex;gap:6px;width:100%;justify-content:flex-start}
+.icon-btn{min-height:40px;min-width:40px;border:1px solid var(--line);background:var(--card);color:var(--brand);border-radius:12px;padding:0 12px;font-weight:800;font-size:13px;cursor:pointer}
+.hero{position:relative;overflow:hidden;margin:14px 0 14px;border-radius:28px;padding:22px 20px 58px;color:#fff;
+background:linear-gradient(160deg,#3b0d16 0%,#6d1a28 55%,#9b2f3a 100%);box-shadow:0 16px 38px #6d1a2833}
+.hero svg.sky{position:absolute;inset:auto 0 0 0;width:100%;height:64px;opacity:.3;pointer-events:none}
+.hero .snow{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1.2px,transparent 1.6px),radial-gradient(#fff 1px,transparent 1.4px);background-size:46px 46px,29px 29px;background-position:0 0,13px 17px;opacity:.16}
+.hero-top{position:relative;z-index:1;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.hero-kicker{font-size:13px;font-weight:800;opacity:.85}
+.countdown{font-size:30px;font-weight:880;letter-spacing:-.03em;line-height:1.15;margin-top:2px}
+.clock{display:flex;gap:7px;margin-top:12px;position:relative;z-index:1;direction:rtl}
+.unit{flex:1;background:#ffffff1c;border:1px solid #ffffff26;border-radius:14px;padding:8px 4px;text-align:center}
+.unit strong{display:block;font-size:24px;font-weight:880;font-variant-numeric:tabular-nums}.unit span{font-size:12px;opacity:.92;font-weight:700}
+.live{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;white-space:nowrap;background:#0003;border-radius:99px;padding:5px 10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7cfc9a;box-shadow:0 0 0 0 #7cfc9a99;animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px #7cfc9a00}100%{box-shadow:0 0 0 0 #7cfc9a00}}
+.hero-note{position:relative;z-index:1;font-size:13px;opacity:.85;margin-top:10px}
+.updated{position:relative;z-index:1;font-size:12px;opacity:.85;margin-top:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+.card h2{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}.card p{margin:0 0 6px;color:var(--muted);font-size:14px}
+.now-card{background:linear-gradient(180deg,var(--card),var(--surface))}
+.kicker{font-size:12px;color:var(--brand2);font-weight:850;margin-bottom:4px}
+.now-title{font-size:clamp(23px,6vw,30px);line-height:1.18;font-weight:880;letter-spacing:-.025em}
+.now-sub{color:var(--muted);font-size:14px;margin-top:4px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;text-decoration:none;border-radius:13px;padding:10px 14px;background:var(--brand);color:#fff;border:1px solid var(--brand);font-size:14px;font-weight:850;cursor:pointer}
+[data-theme=dark] .btn{color:#1c1c22}@media (prefers-color-scheme:dark){[data-theme=auto] .btn{color:#1c1c22}}
+.btn.sec{background:var(--card);color:var(--brand);border-color:var(--line)}.btn.wide{flex:1}
+.wx-now{display:flex;align-items:center;gap:14px}.wx-big{font-size:46px;line-height:1}
+.wx-temp{font-size:34px;font-weight:880;letter-spacing:-.03em}.wx-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:9px;text-align:center}
+.stat .k{font-size:11px;color:var(--muted);font-weight:750}.stat .v{font-size:16px;font-weight:850}
+.advice{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--soft);font-size:13px;font-weight:650}
+.hotel-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.badge{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:99px;background:var(--soft);color:var(--brand);font-size:12px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+ul.plain{list-style:none;margin:8px 0 0;padding:0}ul.plain li{padding:7px 0;border-top:1px solid var(--line);font-size:14px}ul.plain li:first-child{border:0}
+.offline{display:flex;gap:12px;align-items:flex-start;background:var(--surface)}.offline .ic{font-size:22px}
+h2.view-title{font-size:26px;margin:18px 4px 2px;letter-spacing:-.02em}.view-sub{margin:0 4px 12px;color:var(--muted);font-size:13px}
+.jump{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none}.jump::-webkit-scrollbar{display:none}
+.jump a{flex:0 0 auto;text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 12px;font-size:13px;font-weight:800;color:var(--brand)}
+.day{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden;position:relative;scroll-margin-top:16px}
+.day.today{border:2px solid var(--brand2)}.day.today:before{content:"היום";position:absolute;left:14px;top:12px;background:var(--brand);color:#fff;font-size:11px;font-weight:850;padding:4px 9px;border-radius:99px;z-index:2}
+.day.past{opacity:.6}
+.day-toggle{display:block;width:100%;border:0;background:transparent;color:inherit;text-align:inherit;padding:14px 14px 12px;cursor:pointer}
+.day-head{display:grid;grid-template-columns:56px minmax(0,1fr) 32px;gap:10px;align-items:start}
+.datebox{border-radius:18px;background:var(--soft);color:var(--brand);text-align:center;padding:8px 4px;min-height:60px;display:flex;flex-direction:column;justify-content:center}
+.datebox .dow{font-size:11px;font-weight:850}.datebox .num{font-size:24px;font-weight:880;line-height:1.05}
+.route h3{margin:2px 0 2px;font-size:17px;line-height:1.3}.route p{margin:0;color:var(--muted);font-size:13px}
+.chev{width:32px;height:32px;border-radius:11px;background:var(--soft);display:grid;place-items:center;color:var(--brand2)}
+.chev:before{content:"";width:9px;height:9px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg);margin-top:-3px;transition:transform .2s}
+.day.open .chev:before{transform:rotate(225deg);margin-top:3px}
+.wsum{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;padding:9px 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;font-weight:820}
+.wsum .sep{opacity:.35}.hint{margin-top:8px;font-size:12px;color:var(--brand2);font-weight:800}
+.day-details{margin:0 12px 12px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.day-details[hidden]{display:none}
+.stop{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.stop:first-child{border:0}
+.stop .t{font-weight:850;color:var(--brand2);direction:ltr;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
+.stop .x{font-size:14px;line-height:1.4}
+.nav{display:inline-flex;align-items:center;min-height:38px;padding:0 11px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--brand);text-decoration:none;font-size:12px;font-weight:850;white-space:nowrap;cursor:pointer}
+.progress{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:8px 0 4px}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--brand2),var(--gold));border-radius:99px;transition:width .3s}
+.gear{display:grid;gap:7px}
+.g{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:15px;cursor:pointer}
+.g input{width:24px;height:24px;accent-color:#9b2f3a;flex:none}.g .gi{font-size:20px}.g .gn{flex:1;font-size:15px;font-weight:750}
+.g.done{background:var(--surface)}.g.done .gn{text-decoration:line-through;opacity:.55}
+.g .rm{border:0;background:transparent;color:var(--muted);font-size:18px;min-width:36px;min-height:36px;cursor:pointer}
+.add{display:grid;grid-template-columns:1fr auto;gap:7px;margin:10px 0}
+.add input{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:11px 12px;font:inherit;font-size:16px;min-width:0}
+.filter{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;margin:6px 0 10px}.filter input{width:22px;height:22px;accent-color:#9b2f3a}
+.fx{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;margin-top:10px}
+.fx input,.fx select{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:11px 12px;font:inherit;font-size:16px;min-width:0}
+.fx-out{font-size:26px;font-weight:880;margin-top:8px}
+.clocks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.clocks .stat .v{font-size:26px;font-variant-numeric:tabular-nums}
+small.src{display:block;color:var(--muted);font-size:11px;margin-top:6px}small.src a{color:var(--brand2)}
+.quick-nav{position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));width:min(440px,calc(100% - 24px));display:flex;gap:4px;padding:7px;border-radius:22px;
+background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);box-shadow:0 8px 32px #2a1a1c2e;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.quick-nav a{flex:1;text-align:center;text-decoration:none;color:var(--brand);padding:9px 2px 8px;border-radius:16px;font-size:12px;font-weight:820;line-height:1.2}
+.quick-nav a b{display:block;font-size:19px;font-weight:400;margin-bottom:2px}
+.quick-nav a[aria-current=page]{background:var(--brand);color:#fff}[data-theme=dark] .quick-nav a[aria-current=page]{color:#1c1c22}
+@media (prefers-color-scheme:dark){[data-theme=auto] .quick-nav a[aria-current=page]{color:#1c1c22}}
+.view[hidden]{display:none}
+.foot{text-align:center;color:var(--muted);font-size:12px;margin:22px 8px 0}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 8px;margin-top:6px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:12px;font-size:13px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
+.toast.on{opacity:1}
+.seg{display:flex;gap:4px;padding:4px;margin:0 0 12px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.seg button{flex:1;min-height:40px;border:0;border-radius:12px;background:transparent;color:var(--brand);font-weight:850;font-size:14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--brand);color:#fff}[data-theme=dark] .seg button[aria-pressed=true]{color:#1c1c22}
+@media (prefers-color-scheme:dark){[data-theme=auto] .seg button[aria-pressed=true]{color:#1c1c22}}
+.pcs{display:grid;gap:12px;margin-top:4px}
+@media (min-width:640px){.pcs{grid-template-columns:1fr 1fr}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pc-img{position:relative;aspect-ratio:16/10;background:linear-gradient(150deg,#3b0d16,#6d1a28 55%,#9b2f3a);overflow:hidden}
+.pc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .35s}
+.pc-img img.ok{opacity:1}
+.pc-img .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:46px;opacity:.9}
+.pc-img .ph:after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:radial-gradient(#fff 1px,transparent 1.4px) 0 0/22px 22px;opacity:.18}
+.pc-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 45%,#0009);pointer-events:none}
+.pc-cat,.pc-time{position:absolute;z-index:2;top:10px;font-size:12px;font-weight:850;padding:5px 10px;border-radius:99px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pc-cat{right:10px;background:#fffffff0;color:#6d1a28}.pc-time{left:10px;background:#6d1a28e6;color:#fff;direction:ltr;font-variant-numeric:tabular-nums}
+.pc-name{position:absolute;z-index:2;bottom:9px;right:12px;left:12px;color:#fff;font-size:12px;font-weight:750;opacity:.95;text-shadow:0 1px 4px #0008;direction:ltr;text-align:right}
+.pc-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h4{margin:0;font-size:17px;line-height:1.3;letter-spacing:-.01em}
+.pc p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.pc-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.pc-meta span{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:99px;background:var(--soft);color:var(--brand);font-size:12px;font-weight:800}
+.pc-meta span.chk{background:#d8a34a26;color:#8a5a00}[data-theme=dark] .pc-meta span.chk{color:#f0c27a}
+@media (prefers-color-scheme:dark){[data-theme=auto] .pc-meta span.chk{color:#f0c27a}}
+.pc .btns{margin-top:auto;padding-top:6px}.pc .btn{min-height:40px;font-size:13px;padding:8px 12px}
+.pc-more{border-top:1px solid var(--line);padding-top:8px;display:grid;gap:6px}.pc-more[hidden]{display:none}
+.pc-more b{color:var(--ink)}.pc-more small{color:var(--muted);font-size:11px}.pc-more small a{color:var(--brand2)}
+.pc .btns>*{flex:1}.nw{white-space:nowrap;unicode-bidi:isolate}
+.pc-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.day-details.cm{background:transparent;border:0;padding:2px 0 0;margin:0 10px 12px}
+.credits li{font-size:12px;color:var(--muted)}.credits a{color:var(--brand2)}
+.credits-disclosure{margin-top:12px;font-size:12px;text-align:right;color:var(--muted)}
+.credits-disclosure summary{font-size:11px;cursor:pointer;opacity:.65;width:max-content;max-width:100%;margin-inline-start:auto}
+.credits-disclosure p{font-size:12px}
+.credits-disclosure ul{max-height:260px;overflow:auto;padding-inline-start:18px}
+</style></head><body><main class="wrap">
+<header><div><div class="eyebrow">טיול חורף • 10–13.12.2026</div><h1>ברלין 🇩🇪</h1>
+<p class="sub">מה צריך עכשיו: טיסה, היום במסלול, ניווט, מזג אוויר וציוד.</p></div>
+<div class="actions"><button class="icon-btn" id="shareBtn">שיתוף</button><button class="icon-btn" id="themeBtn">◐ אוטומטי</button><button class="icon-btn" id="refreshBtn" aria-label="רענון">↻</button></div></header>
+
+<div class="view" data-view="today">
+<section class="hero"><div class="snow"></div>
+<svg class="sky" viewBox="0 0 400 90" preserveAspectRatio="none" fill="#fff"><path d="M0 90V70h18v-8h10v8h14V58h8v12h20V50h6v20h16V66h30V60h6v-6h-4v-4h22v4h-4v6h6v6h4V40h3V8h2v18a9 9 0 0 1 6 0V2h2v24a9 9 0 0 1 0 17v27h12V62h22v8h10V56h14v14h16V64h8v6h20V52h10v18h22V60h12v10h16V66h14v24z"/></svg>
+<div class="hero-top"><div><div class="hero-kicker" id="heroKicker">יוצאים לברלין</div><div class="countdown" id="countdown">…</div></div>
+<div class="live" id="live"><span class="dot"></span><span>LIVE</span></div></div>
+<div class="clock" id="clock"></div>
+<div class="hero-note" id="heroNote"></div><div class="updated" id="updated"></div></section>
+<section class="card now-card" id="now"></section>
+<section class="card" id="wxNow"><div class="kicker">עכשיו בברלין</div><div class="wx-now"><div class="wx-big">…</div><div><div class="wx-temp">–°</div><div class="now-sub">טוען תחזית…</div></div></div></section>
+<section class="card" id="hotelCard"></section>
+<section class="card offline"><span class="ic">▣</span><div><strong id="offlineStatus">האתר נשמר לשימוש בלי קליטה</strong>
+<p>המסלול והציוד נשמרים במכשיר. מפות, ניווט ותחזית חדשה דורשים חיבור.</p></div></section>
+</div>
+
+<div class="view" data-view="route" hidden>
+<h2 class="view-title">המסלול והתחזית</h2><p class="view-sub">לחצו על יום לפרטים ולניווט • טמפרטורות ב־°C</p>
+<div class="seg" role="group" aria-label="תצוגת המסלול"><button type="button" data-mode="cards">🖼️ כרטיסים</button><button type="button" data-mode="timeline">🕒 ציר זמן</button></div>
+<nav class="jump" id="jump"></nav><div id="days"></div>
+<section class="card"><h2>✨ אופציות נוספות</h2><div id="extras"></div></section>
+<section class="card"><h2>🧭 עקרונות הטיול</h2><ul class="plain" id="principles"></ul></section>
+</div>
+
+<div class="view" data-view="packing" hidden>
+<h2 class="view-title">רשימת ציוד</h2><p class="view-sub">מסמנים מה כבר ארזנו. הסימונים והפריטים שתוסיפו נשמרים רק במכשיר הזה.</p>
+<section class="card"><div class="hotel-top"><strong id="packCount">ארזתי 0/0</strong><button class="nav" id="packReset">איפוס</button></div><div class="progress"><i id="packBar" style="width:0"></i></div>
+<form class="add" id="addForm"><input id="addInput" placeholder="להוסיף פריט…" autocomplete="off"><button class="btn">＋ הוספה</button></form>
+<label class="filter"><input type="checkbox" id="onlyLeft">רק מה שעוד לא ארזתי</label>
+<div class="gear" id="gear"></div></section>
+</div>
+
+<div class="view" data-view="info" hidden>
+<h2 class="view-title">🇩🇪 טוב לדעת בברלין</h2><p class="view-sub">כמה דברים שימושיים שיהיו איתנו בדרך.</p>
+<section class="card"><h2>€ כסף ומחשבון המרה</h2><p>בגרמניה משלמים באירו (EUR).</p><div class="badge" id="fxRate">טוען שער…</div>
+<div class="fx"><input id="fxAmt" type="number" inputmode="decimal" value="20"><select id="fxDir"><option value="e2i">€ → ₪</option><option value="i2e">₪ → €</option></select></div>
+<div class="fx-out" id="fxOut">–</div><small class="src">שער יומי להערכה בלבד, לא שער עסקה. מקור: <a href="https://frankfurter.dev" target="_blank" rel="noopener">Frankfurter</a></small></section>
+<section class="card"><h2>🕒 השעה כאן ובבית</h2><div class="clocks"><div class="stat"><div class="k">ברלין</div><div class="v" id="tBer">–</div></div><div class="stat"><div class="k">ישראל</div><div class="v" id="tIsr">–</div></div></div>
+<small class="src">מתעדכן לפי אזורי הזמן המקומיים.</small></section>
+<section class="card"><h2>🔌 חשמל ומתאמים</h2><p id="power"></p><p>לתקע ישראלי עם שלושה פינים צריך מתאם. מטען עם שני פינים עגולים מתאים.</p><small class="src" id="powerSrc"></small></section>
+<section class="card"><h2>☎️ במקרה חירום</h2><p id="emerg"></p><div class="btns"><a class="btn" href="tel:112">חיוג 112</a><a class="btn sec" href="tel:110">חיוג 110</a></div><small class="src" id="emergSrc"></small></section>
+<section class="card"><h2>🥗 אוכל</h2><ul class="plain" id="food"></ul></section>
+
+<section class="card"><h2>📱 ווידג׳ט למסך הבית</h2>
+<p>ברלין בתמונה, ספירה לאחור וטיסה. בזמן הטיול: הפעילות הבאה.</p>
+<ol style="font-size:14px;color:var(--muted);padding-inline-start:20px;margin:6px 0">
+<li>מתקינים <a href="https://apps.apple.com/app/scriptable/id1405459188" target="_blank" rel="noopener">Scriptable</a> ומעתיקים את הקוד.</li>
+<li>מדביקים בסקריפט חדש ושומרים.</li>
+<li>מוסיפים ווידג׳ט Scriptable למסך הבית ובוחרים את הסקריפט.</li>
+</ol>
+<div class="btns"><button class="btn" id="copyWidget">העתקת קוד הווידג׳ט</button><a class="btn sec" href="widget.html">הצגת הקוד</a></div>
+<small class="src">עיצוב 5 · תמונה רחבה · גרסה 5</small></section>
+</div>
+
+<footer class="foot">התחזית מ־<a href="https://open-meteo.com" target="_blank" rel="noopener">Open‑Meteo</a>, מתרעננת בכל טעינה ובכל 30 דקות.<br><span class="pill">תחזית ≠ הבטחה</span><details class="credits-disclosure"><summary>מקורות וקרדיטים</summary><p>תמונות המקומות מ־Wikimedia Commons, לפי הרישיון של כל תמונה.</p><ul class="plain credits" id="credits"></ul></details></footer>
+</main>
+<nav class="quick-nav"><a href="#today"><b>◉</b>היום</a><a href="#route"><b>⌁</b>המסלול</a><a href="#packing"><b>✓</b>הציוד</a><a href="#info"><b>ⓘ</b>מידע</a></nav>
+<div class="toast" id="toast"></div>
+<script>
+const T={"title": "ברלין 10–13.12.2026", "start": "2026-12-10T10:20:00+02:00", "end": "2026-12-13T20:10:00+02:00", "tz": "Europe/Berlin", "hotel": {"name": "Limehome Berlin Klosterstraße", "address": "Klosterstraße 62, 10179 Berlin", "notes": ["צ׳ק־אין מ־15:00", "Queen Room", "אין קבלה: צ׳ק־אין מקוון מראש + תעודה מזהה", "צ׳ק־אאוט עד 11:00 (מומלץ 10:15)"], "lat": 52.517, "lon": 13.4113}, "days": [{"date": "2026-12-10", "label": "חמישי 10.12", "title": "נחיתה ומיטה", "items": [{"time": "10:20", "text": "טיסה BZ272 תל אביב → ברלין (BER), נחיתה 13:50", "map": "Berlin Brandenburg Airport BER", "tz": "+02:00"}, {"time": "15:00", "text": "צ׳ק־אין ב־Limehome Klosterstraße", "map": "Klosterstraße 62, 10179 Berlin", "tz": "+01:00"}, {"text": "Nikolaiviertel", "map": "Nikolaiviertel Berlin", "tz": "+01:00"}, {"text": "Rotes Rathaus", "map": "Rotes Rathaus Berlin", "tz": "+01:00"}, {"text": "Alexanderplatz", "map": "Alexanderplatz Berlin", "tz": "+01:00"}], "icon": "✈️"}, {"date": "2026-12-11", "label": "שישי 11.12", "title": "המרכז הקלאסי", "items": [{"text": "Brandenburger Tor", "map": "Brandenburger Tor Berlin", "tz": "+01:00"}, {"text": "כיפת הרייכסטאג (רק אם נרשמים מראש)", "map": "Reichstag dome Berlin", "tz": "+01:00"}, {"text": "Tiergarten ו־Siegessäule", "map": "Siegessäule Berlin", "tz": "+01:00"}, {"text": "שוק כריסמס Charlottenburg", "map": "Weihnachtsmarkt Schloss Charlottenburg", "tz": "+01:00"}, {"time": "19:30", "text": "אופציה: מופע BLINDED by DELIGHT (לא הוזמן)", "map": "BLINDED by DELIGHT Berlin", "tz": "+01:00"}], "icon": "🏛️"}, {"date": "2026-12-12", "label": "שבת 12.12", "title": "ספרה, גרפיטי ושווקים", "items": [{"text": "Humboldt Forum וגדות השפרה", "map": "Humboldt Forum Berlin", "tz": "+01:00"}, {"text": "East Side Gallery", "map": "East Side Gallery Berlin", "tz": "+01:00"}, {"text": "שוק ימי־הביניים ב־RAW", "map": "RAW-Gelände Berlin", "tz": "+01:00"}, {"text": "שוק Lucia ב־Kulturbrauerei", "map": "Lucia Weihnachtsmarkt Kulturbrauerei", "tz": "+01:00"}, {"text": "שוק Gendarmenmarkt", "map": "Gendarmenmarkt Weihnachtsmarkt Berlin", "tz": "+01:00"}], "icon": "🎨"}, {"date": "2026-12-13", "label": "ראשון 13.12", "title": "בוקר קליל וחזרה", "items": [{"text": "ארוחת בוקר", "map": "breakfast near Klosterstraße 62 Berlin", "tz": "+01:00"}, {"time": "10:15", "text": "צ׳ק־אאוט (עד 11:00)", "map": "Klosterstraße 62, 10179 Berlin", "tz": "+01:00"}, {"time": "10:30", "text": "יציאה לכיוון BER", "map": "Berlin Brandenburg Airport BER", "tz": "+01:00"}, {"time": "14:50", "text": "טיסה BZ271 ברלין → תל אביב, נחיתה 20:10 (שעון ישראל)", "map": "Berlin Brandenburg Airport BER", "tz": "+01:00"}], "icon": "🧳"}], "food": ["תפריט טבעוני מוקפד: בלי שום, חריף, כוסברה, חיקויי בשר מעובדים, בצל חי, טחינה ועוד. לשאול על המרכיבים לפני הזמנה.", "לחפש מקומות עם מנה טבעונית מתאימה לצד אוכל בשרי."], "principles": ["שווקי כריסמס הם המטרה המרכזית", "יום ראשון קליל", "בלי אנדרטאות שואה", "תצפיות ומופע רצויים"], "checklist": [{"t": "דרכונים / תעודה מזהה", "i": "🛂"}, {"t": "צ׳ק־אין מקוון ל־Limehome", "i": "🏨"}, {"t": "כרטיסי טיסה BZ272 / BZ271", "i": "🎫"}, {"t": "הרשמה לכיפת הרייכסטאג (אם רוצים)", "i": "🏛️"}, {"t": "מעילים, כפפות, כובע, צעיף", "i": "🧥"}, {"t": "נעליים נוחות להליכה", "i": "🥾"}, {"t": "מטען + סוללה ניידת", "i": "🔋"}, {"t": "כרטיס אשראי / מעט מזומן ביורו", "i": "💳"}, {"t": "חטיפים טבעוניים מתאימים", "i": "🥜"}, {"t": "ביטוח נסיעות", "i": "🩺"}], "note": "שעות מופיעות רק כשנקבעו (טיסות, צ׳ק־אין/אאוט, מופע). שאר הסדר הוא הצעה גמישה.", "extras": [{"text": "מגדל הטלוויזיה (Fernsehturm)", "map": "Berliner Fernsehturm", "icon": "🗼"}, {"text": "Apple Store", "map": "Apple Store Berlin", "icon": "🍏"}, {"text": "גיימינג", "map": null, "icon": "🎮"}, {"text": "ALIZÉ (אופציה)", "map": "ALIZÉ Berlin", "icon": "✨"}], "site": "https://berlin-trip-app.vercel.app/", "facts": {"power": {"text": "230V · 50Hz · שקעים Type C ו־Type F (תקע אירופי עגול).", "src": "ADAC", "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/deutschland/wissenswertes/"}, "emergency": {"text": "112 אמבולנס וכיבוי אש · 110 משטרה. השיחה חינמית.", "src": "Handbook Germany", "url": "https://handbookgermany.de/en/emergencies"}}, "places": {"Berlin Brandenburg Airport BER": {"name": "Flughafen BER", "img": "ber", "icon": "✈️", "cat": "טיסה ותחבורה", "kind": "logistics", "desc": "נמל התעופה הבינלאומי של ברלין, בשנפלד, כ־18 ק״מ דרומית־מזרחית למרכז העיר.", "why": "כאן מתחיל ונגמר הטיול. כדאי להשאיר מרווח זמן לנסיעה בין המרכז לשדה.", "dur": null, "cost": null, "wiki": "https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport"}, "Klosterstraße 62, 10179 Berlin": {"name": "Limehome Berlin Klosterstraße", "img": null, "icon": "🏨", "cat": "לינה", "kind": "logistics", "desc": "הבסיס שלנו לשלושה לילות, ברובע מיטה, במרחק הליכה מ־Alexanderplatz ומ־Nikolaiviertel.", "why": "אין קבלה: עושים צ׳ק־אין מקוון מראש ושומרים את פרטי הכניסה מהמייל בטלפון.", "dur": null, "cost": null}, "Nikolaiviertel Berlin": {"name": "Nikolaiviertel", "img": "nikolai", "icon": "🏘️", "cat": "רובע היסטורי", "desc": "הרובע העתיק של ברלין, שנוסד בסביבות שנת 1200. יחד עם Cölln הוא הלב ההיסטורי המשוחזר של העיר, חמש דקות מ־Alexanderplatz.", "why": "סמטאות קטנות ושקטות ממש ליד המלון: טיול ערב רגוע ראשון בעיר, בלי תכנון ובלי כרטיסים.", "more": "במרכז הרובע עומדת כנסיית ניקולאי (Nikolaikirche), שעל שמה נקרא הרובע.", "dur": "30–45 דק׳", "cost": "חינם · מרחב ציבורי", "wiki": "https://en.wikipedia.org/wiki/Nikolaiviertel"}, "Rotes Rathaus Berlin": {"name": "Rotes Rathaus", "img": "rathaus", "icon": "🏛️", "cat": "אדריכלות", "desc": "״בית העירייה האדום״ של ברלין, ליד Alexanderplatz. כאן יושבים ראש העיר וממשלת מדינת ברלין (הסנאט).", "why": "בניין לבנים אדום מרשים בדיוק על הדרך בין המלון ל־Alexanderplatz. עצירה קצרה לתמונה.", "dur": "10–15 דק׳ מבחוץ", "cost": "חינם מבחוץ", "wiki": "https://en.wikipedia.org/wiki/Rotes_Rathaus"}, "Alexanderplatz Berlin": {"name": "Alexanderplatz", "img": "alex", "icon": "🕰️", "cat": "כיכר עירונית", "desc": "כיכר גדולה ומרכז תחבורה במרכז ברלין, הקרויה על שם הצאר הרוסי אלכסנדר הראשון. מגדל הטלוויזיה (Fernsehturm) עומד ממש לידה.", "why": "שעון העולם (Weltzeituhr) בכיכר הוא מקום מפגש ותמונה זוגית קלאסית, ומשם רואים את המגדל מקרוב.", "dur": "20–30 דק׳", "cost": "חינם · מרחב ציבורי", "wiki": "https://en.wikipedia.org/wiki/Alexanderplatz"}, "Brandenburger Tor Berlin": {"name": "Brandenburger Tor", "img": "tor", "icon": "🏛️", "cat": "סמל העיר", "desc": "שער ניאו־קלאסי מהמאה ה־18 ואחד מסמליה המוכרים ביותר של גרמניה. נבנה בשנים 1788–1791 בהוראת המלך פרידריך וילהלם השני.", "why": "התמונה הזוגית של הטיול ופתיחה טבעית ליום, ומשם הליכה קצרה לרייכסטאג ולטירגרטן.", "dur": "20–30 דק׳", "cost": "חינם · מרחב ציבורי", "wiki": "https://en.wikipedia.org/wiki/Brandenburg_Gate"}, "Reichstag dome Berlin": {"name": "Reichstagskuppel", "img": "reichstag", "icon": "🔭", "cat": "תצפית", "desc": "בניין הרייכסטאג הוא מושב הבונדסטאג, הפרלמנט הגרמני. כיפת הזכוכית ומרפסת הגג פתוחות לציבור, עם תצפית על רובע הממשל ועל אתרי העיר.", "why": "תצפית חינמית ומרשימה על ברלין, בדיוק לפי העיקרון ״תצפיות רצויות״.", "more": "כניסה כל רבע שעה, כניסה אחרונה 21:45. ההרשמה דורשת שם מלא ותאריך לידה לכל משתתף, ובכניסה מציגים תעודה מזהה מקורית. בלי הרשמה מראש: מרכז השירות ליד הבניין מנפיק אישורים לפחות שעתיים מראש, אם נשארו מקומות.", "dur": "60–90 דק׳ כולל בידוק", "cost": "חינם · חובה הרשמה מראש", "src": {"label": "Bundestag", "url": "https://www.bundestag.de/en/visittheBundestag/dome/registration-245686"}, "wiki": "https://en.wikipedia.org/wiki/Reichstag_building"}, "Siegessäule Berlin": {"name": "Siegessäule · Tiergarten", "img": "sieges", "pos": "50% 12%", "icon": "🌳", "cat": "פארק ותצפית", "desc": "עמוד הניצחון במרכז הטירגרטן, מהפארקים העירוניים הגדולים בגרמניה. 285 מדרגות לולייניות מובילות לתצפית בגובה כ־51 מטר.", "why": "הליכה בפארק מהשער אל העמוד, ותצפית לשניים למי שמוכן לטפס.", "more": "פתוח כל יום 9:30–17:30. אין מעלית ואין שירותים. משלמים במזומן בלבד, בקופה שבבסיס העמוד.", "dur": "1–1.5 שעות", "cost": "€4.50 לאדם · מזומן בלבד", "src": {"label": "visitBerlin", "url": "https://www.visitberlin.de/de/siegessaeule-berlin"}, "wiki": "https://en.wikipedia.org/wiki/Victory_Column_(Berlin)"}, "Weihnachtsmarkt Schloss Charlottenburg": {"name": "Weihnachtsmarkt am Schloss Charlottenburg", "img": "charlottenburg", "icon": "🎄", "cat": "שוק כריסמס", "desc": "שוק חג המולד מול ארמון שרלוטנבורג הבארוקי, עם יותר מ־100 דוכנים בגני הארמון. עם רדת החשכה מוקרן מופע אורות על חזית הארמון.", "why": "שוק עם תפאורה של ארמון מואר. מתאים במיוחד לערב זוגי ראשון בשווקים.", "more": "פתוח 23.11–27.12.2026. שישי 12:00–22:00.", "dur": "1.5–2 שעות", "cost": "כניסה חינם", "src": {"label": "visitBerlin", "url": "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin"}, "wiki": "https://en.wikipedia.org/wiki/Charlottenburg_Palace"}, "BLINDED by DELIGHT Berlin": {"name": "Friedrichstadt-Palast", "img": "palast", "icon": "🎭", "cat": "מופע ערב", "desc": "ה־Grand Show הנוכחית של Friedrichstadt-Palast, תיאטרון הרוויו ברחוב פרידריך במיטה.", "why": "ערב חגיגי לשניים, בדיוק לפי העיקרון ״מופע רצוי״. עדיין לא הוזמן.", "dur": "לבדיקה", "cost": "לבדיקה · משתנה לפי תאריך ומקום", "src": {"label": "palast.berlin", "url": "https://www.palast.berlin/preise-saalplan"}, "wiki": "https://en.wikipedia.org/wiki/Friedrichstadt-Palast"}, "Humboldt Forum Berlin": {"name": "Humboldt Forum", "img": "humboldt", "icon": "🏛️", "cat": "מוזיאון", "desc": "מוזיאון לתרבות ולאמנות בארמון ברלין המשוחזר שבאי המוזיאונים, ובו האוספים הלא־אירופיים של מוזיאוני ברלין.", "why": "מתחילים את היום בחום. חלק מהתערוכות בכניסה חופשית, ומרפסת הגג משקיפה על העיר והשפרה.", "more": "פתוח רביעי–שני 10:30–18:30, סגור בימי שלישי. בכניסה חופשית: Schlosskeller, Skulpturensaal, Videopanorama ועוד. מרפסת הגג: €3.", "dur": "1–2 שעות", "cost": "חלק חינם · תערוכות מרכזיות €9", "src": {"label": "Humboldt Forum", "url": "https://www.humboldtforum.org/de/besuch/preise-und-tickets/"}, "wiki": "https://en.wikipedia.org/wiki/Humboldt_Forum"}, "East Side Gallery Berlin": {"name": "East Side Gallery", "img": "esg", "icon": "🎨", "cat": "אמנות רחוב", "desc": "הקטע הארוך ביותר ששרד מחומת ברלין, כ־1.3 ק״מ לאורך השפרה. 118 אמנים מ־21 מדינות ציירו עליו אחרי נפילת החומה.", "why": "הליכה לאורך הנהר עם עשרות קירות צבעוניים לתמונות, ומשם קרוב ל־RAW.", "more": "פתוח מסביב לשעון. תחנה קרובה: Warschauer Straße.", "dur": "45–60 דק׳", "cost": "כניסה חינם", "src": {"label": "Stiftung Berliner Mauer", "url": "https://www.stiftung-berliner-mauer.de/de/east-side-gallery/besuch/karte"}, "wiki": "https://en.wikipedia.org/wiki/East_Side_Gallery"}, "RAW-Gelände Berlin": {"name": "Historischer Weihnachtsmarkt · RAW", "img": "raw", "icon": "🏰", "cat": "שוק כריסמס", "desc": "מתחם תרבות ובילוי בפרידריכסהיין, במוסך רכבות ישן. בעונת החגים הוא הופך לכפר ימי־ביניים עם בעלי מלאכה, להטוטנים ופינות אש.", "why": "חוויה אחרת מהשווקים הקלאסיים: אווירה מחוספסת, אש ומשקאות חמים. כמה דקות הליכה מ־East Side Gallery.", "more": "שבת 12:00–23:00. ימי חול 15:00–22:00 (שישי עד 23:00). פתוח עד 22.12.2026.", "dur": "1–1.5 שעות", "cost": "€4 לאדם בשבת", "src": {"label": "visitBerlin", "url": "https://www.visitberlin.de/de/weihnachtsmarkt-historischer-weihnachtsmarkt-RAW-berlin"}, "wiki": "https://de.wikipedia.org/wiki/RAW-Friedrichshain"}, "Lucia Weihnachtsmarkt Kulturbrauerei": {"name": "Lucia Weihnachtsmarkt · Kulturbrauerei", "img": "lucia", "icon": "🕯️", "cat": "שוק כריסמס", "desc": "שוק חג מולד בסגנון סקנדינבי בחצרות של מבשלת בירה מהמאה ה־19 בפרנצלאואר ברג, שהיום היא מתחם תרבות.", "why": "חצרות לבנים, אורות חמימים ומדורות: השוק האינטימי ביותר ברשימה, מושלם לשעות הערב.", "more": "פתוח 23.11–22.12.2026. בסופי שבוע 13:00–22:00.", "dur": "כשעה", "cost": "כניסה חינם", "src": {"label": "Lucia Weihnachtsmarkt", "url": "https://www.lucia-weihnachtsmarkt.de/visit"}, "wiki": "https://en.wikipedia.org/wiki/Kulturbrauerei"}, "Gendarmenmarkt Weihnachtsmarkt Berlin": {"name": "WeihnachtsZauber Gendarmenmarkt", "img": "gendarmen", "icon": "✨", "cat": "שוק כריסמס", "desc": "הכיכר שבין בית הקונצרטים לכנסייה הצרפתית ולכנסייה הגרמנית. בעונת החגים יש בה שוק עם אומנות, במה והופעות, ואוכל באוהלים מחוממים.", "why": "השוק המהודר בעיר וסיום חגיגי לשבת. הבמה והאוהלים המחוממים טובים לערב קר.", "more": "שישי–שבת 11:00–23:00. הכניסה החינמית (שני–שישי 11:00–14:00) לא חלה בשבת.", "dur": "1–1.5 שעות", "cost": "€2 לאדם", "src": {"label": "WeihnachtsZauber", "url": "https://www.weihnachtsmarkt-berlin.de/faq"}, "wiki": "https://en.wikipedia.org/wiki/Gendarmenmarkt"}, "breakfast near Klosterstraße 62 Berlin": {"name": "ליד המלון", "img": null, "icon": "☕", "cat": "ארוחה", "desc": "בוקר אחרון ורגוע ליד המלון, לפני הצ׳ק־אאוט והנסיעה לשדה.", "why": "לבחור מקום עם מנה טבעונית מתאימה ולשאול על המרכיבים לפני ההזמנה.", "dur": "45–60 דק׳", "cost": "לבדיקה"}}, "credits": {"ber": {"a": "Arne Müseler", "l": "CC BY-SA 3.0 de", "u": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_Terminal_1.jpg"}, "nikolai": {"a": "Fernando Pascullo", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Blue_Hour_in_Berlin.jpg"}, "rathaus": {"a": "Ralf Roletschek (talk)", "l": "GFDL 1.2", "u": "https://commons.wikimedia.org/wiki/File:2009-07-26-berlin-by-RalfR-36.jpg"}, "alex": {"a": "Kemmi.1 (Stefan Kemmerling)", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:DSC_3226_Urania-Weltzeituhr_Berlin_I.jpg"}, "tor": {"a": "Thomas Wolf, www.foto-tw.de", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"}, "reichstag": {"a": "Matthew Field (edit: Waugsberg)", "l": "GFDL 1.2", "u": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg"}, "sieges": {"a": "Taxiarchos228", "l": "FAL", "u": "https://commons.wikimedia.org/wiki/File:Berlin_-_Siegess%C3%A4ule1.jpg"}, "charlottenburg": {"a": "Leonhard Lenz", "l": "CC0", "u": "https://commons.wikimedia.org/wiki/File:Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_37.jpg"}, "palast": {"a": "FriedrichstadtPalast", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Friedrichstadt-Palast_aussen.jpg"}, "humboldt": {"a": "Fridolin freudenfett", "l": "CC BY-SA 4.0", "u": "https://commons.wikimedia.org/wiki/File:Humboldt_Forum_Foyer-002.jpg"}, "esg": {"a": "Lklundin", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:Segment_with_Graffiti_of_the_Berlin_Wall_(3_of_4)_(cropped).jpg"}, "raw": {"a": "Mikado59", "l": "CC BY-SA 3.0", "u": "https://commons.wikimedia.org/wiki/File:RAW_Berlin_Tor1.jpg"}, "lucia": {"a": "Leonhard Lenz", "l": "CC0", "u": "https://commons.wikimedia.org/wiki/File:Christmas_market_Lucia_Kulturbrauerei_Berlin-Prenzlauer_Berg_2024-12-22_09.jpg"}, "gendarmen": {"a": "Andreas Trojak", "l": "CC BY 2.0", "u": "https://commons.wikimedia.org/wiki/File:Weihnachtszauber-Gendarmenmarkt-Berlin2016-Weihnachtsmarkt.jpg"}}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LAT=T.hotel.lat,LON=T.hotel.lon;
+const mapQ=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const navQ=(q,m='transit')=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(q)+'&travelmode='+m;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800)};
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const berDate=(d=new Date())=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin'}).format(d);
+const hm=(tz,d=new Date())=>new Intl.DateTimeFormat('he-IL',{timeZone:tz,hour:'2-digit',minute:'2-digit'}).format(d);
+const DOW=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
+const START=new Date(T.start),END=new Date(T.end);
+const EV=[];T.days.forEach(d=>d.items.forEach(it=>{if(it.time)EV.push({...it,day:d,at:new Date(d.date+'T'+it.time+':00'+it.tz)})}));
+
+const WX=c=>c==0?['☀️','בהיר']:c<=2?['🌤️','מעונן חלקית']:c==3?['☁️','מעונן']:c<=48?['🌫️','ערפל']:c<=57?['🌦️','טפטוף']:c<=67?['🌧️','גשם']:c<=77?['🌨️','שלג']:c<=82?['🌧️','ממטרים']:c<=86?['🌨️','ממטרי שלג']:['⛈️','סופה'];
+const advise=t=>t==null?'':t<=0?'🧣 קפוא: מעיל פוך, כפפות, כובע וצעיף, שכבות.':t<=6?'🧥 קר: מעיל חם ושכבה מתחת, כפפות לערב.':t<=12?'🧥 קריר: מעיל ושכבה קלה.':'👕 נעים יחסית: שכבה קלה.';
+let W=store.get('ber-wx',null),A=store.get('ber-arch',null);
+async function loadWx(){
+  try{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,sunrise,sunset&forecast_days=16&timezone=Europe%2FBerlin`);
+    if(r.ok){W=await r.json();W.fetched=Date.now();store.set('ber-wx',W)}}catch(e){}
+  if(!A){try{const r=await fetch(`https://archive-api.open-meteo.com/v1/archive?latitude=${LAT}&longitude=${LON}&start_date=2025-12-10&end_date=2025-12-13&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FBerlin`);if(r.ok){A=await r.json();store.set('ber-arch',A)}}catch(e){}}
+  renderWx();renderDays();
+}
+function dayWx(date){if(!W||!W.daily)return null;const i=W.daily.time.indexOf(date);if(i<0)return null;const D=W.daily;
+  return{code:D.weather_code[i],max:Math.round(D.temperature_2m_max[i]),min:Math.round(D.temperature_2m_min[i]),rain:D.precipitation_probability_max[i],wind:Math.round(D.wind_speed_10m_max[i]),rise:(D.sunrise[i]||'').slice(11),set:(D.sunset[i]||'').slice(11)}}
+function archWx(date){if(!A||!A.daily)return null;const i=A.daily.time.indexOf(date.replace('2026','2025'));if(i<0)return null;const D=A.daily;return{code:D.weather_code[i],max:Math.round(D.temperature_2m_max[i]),min:Math.round(D.temperature_2m_min[i])}}
+function renderWx(){
+  const el=$('#wxNow');
+  if(!W||!W.current){el.querySelector('.now-sub').textContent='אין חיבור לתחזית כרגע';return}
+  const c=W.current,[ic,tx]=WX(c.weather_code),D=W.daily;
+  el.innerHTML=`<div class="kicker">עכשיו בברלין · ${hm('Europe/Berlin')}</div><div class="wx-now"><div class="wx-big">${ic}</div><div><div class="wx-temp">${Math.round(c.temperature_2m)}°</div><div class="now-sub">${tx} · מרגיש כמו ${Math.round(c.apparent_temperature)}°</div></div></div>
+  <div class="wx-row"><div class="stat"><div class="k">היום</div><div class="v" dir="ltr">${Math.round(D.temperature_2m_min[0])}°–${Math.round(D.temperature_2m_max[0])}°</div></div><div class="stat"><div class="k">💧 גשם</div><div class="v">${D.precipitation_probability_max[0]??'–'}%</div></div><div class="stat"><div class="k">💨 רוח קמ״ש</div><div class="v">${Math.round(c.wind_speed_10m)}</div></div></div>
+  <div class="advice">${advise(c.apparent_temperature)}</div>`;
+  $('#updated').textContent='עדכון אחרון: '+new Date(W.fetched).toLocaleString('he-IL',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})+' • רענון אוטומטי כל 30 דקות';
+}
+
+function phase(n=new Date()){return n<START?'before':n<END?'during':'after'}
+function renderHero(){
+  const n=new Date(),ph=phase(n),cl=$('#clock');
+  if(ph==='before'){const s=Math.max(0,(START-n)/1000),u=[[Math.floor(s/86400),'ימים'],[Math.floor(s%86400/3600),'שעות'],[Math.floor(s%3600/60),'דקות'],[Math.floor(s%60),'שניות']];
+    $('#heroKicker').textContent='ספירה לאחור לטיסה';$('#countdown').textContent='עוד '+u[0][0]+' ימים לברלין 🎄';
+    cl.innerHTML=u.map(([v,l])=>`<div class="unit"><strong>${String(v).padStart(2,'0')}</strong><span>${l}</span></div>`).join('');
+    $('#heroNote').textContent='שווקי כריסמס, אורות, מגדל הטלוויזיה וארבעה ימים של חורף ברלינאי.';}
+  else if(ph==='during'){const di=T.days.findIndex(d=>d.date===berDate(n));$('#heroKicker').textContent='אנחנו בברלין';
+    $('#countdown').textContent=di>=0?`יום ${di+1} מתוך ${T.days.length} · ${T.days[di].title}`:'בברלין';cl.innerHTML='';$('#heroNote').textContent='';}
+  else{$('#heroKicker').textContent='הטיול הסתיים';$('#countdown').textContent='ברלין 10–13.12.2026 🇩🇪';cl.innerHTML='';$('#heroNote').textContent='המסלול והציוד עדיין זמינים לעיון.';}
+}
+function renderNow(){
+  const n=new Date(),ph=phase(n),el=$('#now');let h='';
+  const next=EV.find(e=>e.at>n);
+  if(ph==='before'){const e=EV[0],parts=e.text.split(',');
+    const fl=(e.text.match(/BZ\d+/)||[''])[0];
+    h=`<div class="kicker">הדבר הבא</div><div class="now-title">✈️ טיסה לברלין</div><div class="now-sub"><bdi>${fl}</bdi> · ${esc(e.day.label)} · ${e.time} (שעון ישראל) · ${esc(parts.slice(1).join(',').trim())}</div>
+    <div class="btns"><a class="btn wide" href="#route">המסלול המלא</a><a class="btn sec" href="#packing">הציוד</a><a class="btn sec" href="${navQ(T.hotel.address)}" target="_blank" rel="noopener">🏨 המלון במפה</a></div>`;}
+  else if(ph==='during'){const d=T.days.find(x=>x.date===berDate(n))||T.days[0];
+    h=`<div class="kicker">היום · ${esc(d.label)}</div><div class="now-title">${d.icon} ${esc(d.title)}</div>`+
+    (next?`<div class="now-sub">הבא: ${next.time} · ${esc(next.text)}</div>`:'')+
+    `<div class="btns">${next&&next.map?`<a class="btn wide" href="${navQ(next.map)}" target="_blank" rel="noopener">↗ ניווט ליעד הבא</a>`:''}<a class="btn sec" href="#route" onclick="openDay('${d.date}')">פרטי היום</a><a class="btn sec" href="${navQ(T.hotel.address)}" target="_blank" rel="noopener">🏨 חזרה למלון</a></div>`;}
+  else h=`<div class="kicker">הטיול הסתיים</div><div class="now-title">🇩🇪 כל המסלול נשאר כאן</div><div class="btns"><a class="btn sec" href="#route">המסלול</a><a class="btn sec" href="#packing">הציוד</a></div>`;
+  el.innerHTML=h;
+}
+function renderHotel(){const H=T.hotel;
+  $('#hotelCard').innerHTML=`<div class="hotel-top"><div><div class="kicker">🛏️ כאן ישנים</div><h2><bdi>${esc(H.name)}</bdi></h2><p>📍 <bdi>${esc(H.address)}</bdi></p></div><span class="badge">3 לילות</span></div>
+  <div class="chips">${H.notes.map(x=>`<span class="badge">${esc(x)}</span>`).join('')}</div>
+  <div class="btns"><a class="btn wide" href="${navQ(H.address)}" target="_blank" rel="noopener">↗ ניווט למלון</a><a class="btn sec" href="${mapQ(H.address)}" target="_blank" rel="noopener">מפה</a></div>`;}
+
+const openSet=new Set(store.get('ber-open',[]));
+let MODE=store.get('ber-mode','cards');if(MODE!=='cards'&&MODE!=='timeline')MODE='cards';
+const moreSet=new Set();
+const isCheck=s=>/לבדיקה/.test(s||'');
+const nr=s=>esc(s).replace(/\d[\d.:,]*\s?[–-]\s?\d[\d.:,]*/g,m=>`<span class="nw" dir="ltr">${m}</span>`);
+function placeCard(it,id){const P=T.places[it.map]||{},cr=P.img&&T.credits[P.img],open=moreSet.has(id);
+  const img=P.img?`<img src="img/${P.img}.jpg" alt="${esc(P.name||it.text)}" loading="lazy" decoding="async" width="960" height="600"${P.pos?` style="object-position:${esc(P.pos)}"`:''} onload="this.classList.add('ok')" onerror="this.remove()">`:'';
+  const meta=[P.dur?`<span>⏱ ${nr(P.dur)}</span>`:'',P.cost?`<span class="${isCheck(P.cost)?'chk':''}">💶 ${esc(P.cost)}</span>`:''].join('');
+  const more=[P.why?`<p><b>למה כדאי לנו:</b> ${esc(P.why)}</p>`:'',P.more?`<p>${nr(P.more)}</p>`:'',
+    P.src?`<small>מקור למחיר ולשעות: <a href="${esc(P.src.url)}" target="_blank" rel="noopener">${esc(P.src.label)}</a> · יש לוודא שוב לפני היציאה</small>`:'',
+    P.wiki?`<small>רקע: <a href="${esc(P.wiki)}" target="_blank" rel="noopener">Wikipedia</a></small>`:'',
+    cr?`<small>📷 <a href="${esc(cr.u)}" target="_blank" rel="noopener">${esc(cr.a)}</a> · ${esc(cr.l)} · Wikimedia Commons</small>`:''].join('');
+  return `<article class="pc" data-kind="${P.kind||'place'}"><div class="pc-img"><span class="ph" aria-hidden="true">${P.icon||'📍'}</span>${img}
+    ${P.cat?`<span class="pc-cat">${esc(P.cat)}</span>`:''}${it.time?`<span class="pc-time">${it.time}</span>`:''}${P.name&&!it.text.includes(P.name)?`<span class="pc-name">${esc(P.name)}</span>`:''}</div>
+    <div class="pc-body"><h4>${esc(it.text)}</h4>${P.desc?`<p>${nr(P.desc)}</p>`:''}${meta?`<div class="pc-meta">${meta}</div>`:''}
+    <div class="btns">${it.map?`<a class="btn" href="${navQ(it.map)}" target="_blank" rel="noopener">↗ ניווט</a>`:''}${more?`<button type="button" class="btn sec" data-more="${id}" aria-expanded="${open}">${open?'פחות מידע ▴':'עוד מידע ▾'}</button>`:''}</div>
+    ${more?`<div class="pc-more" id="m-${id}" ${open?'':'hidden'}>${more}</div>`:''}</div></article>`}
+function setMode(m){MODE=m;store.set('ber-mode',m);$$('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===m)));renderDays()}
+$$('.seg button').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
+$('#days').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;const id=b.dataset.more,box=document.getElementById('m-'+id);if(!box)return;
+  const open=box.hidden;box.hidden=!open;open?moreSet.add(id):moreSet.delete(id);b.setAttribute('aria-expanded',String(open));b.textContent=open?'פחות מידע ▴':'עוד מידע ▾'});
+function openDay(date){openSet.add(date);store.set('ber-open',[...openSet]);renderDays();setTimeout(()=>document.getElementById('d-'+date)?.scrollIntoView({behavior:'smooth'}),80)}
+function tog(date){openSet.has(date)?openSet.delete(date):openSet.add(date);store.set('ber-open',[...openSet]);renderDays()}
+function renderDays(){
+  const today=berDate();
+  $('#jump').innerHTML=T.days.map(d=>`<a href="#route" onclick="event.preventDefault();openDay('${d.date}')">${d.icon} ${esc(d.label)}</a>`).join('');
+  $('#days').innerHTML=T.days.map(d=>{
+    const dt=new Date(d.date+'T12:00:00'),w=dayWx(d.date),a=archWx(d.date),open=openSet.has(d.date);
+    const cls=['day',d.date===today?'today':'',d.date<today?'past':'',open?'open':''].join(' ');
+    let ws;
+    if(w){const[ic,tx]=WX(w.code);ws=`<div class="wsum"><span>${ic} <bdi dir="ltr">${w.min}°–${w.max}°</bdi></span><span class="sep">|</span><span>💧 ${w.rain??'–'}%</span><span class="sep">|</span><span>💨 ${w.wind} קמ״ש</span></div><div class="hint">${tx} · ${advise((w.min+w.max)/2)}</div>`}
+    else ws=`<div class="wsum"><span>🕒 תחזית עוד לא זמינה</span>${a?`<span class="sep">|</span><span>בשנה שעברה: ${WX(a.code)[0]} <bdi dir="ltr">${a.min}°–${a.max}°</bdi></span>`:''}</div><div class="hint">התחזית תופיע כאן אוטומטית כ־16 יום לפני התאריך.</div>`;
+    const stops=MODE==='timeline'?d.items.map(it=>`<div class="stop"><span class="t">${it.time||'•'}</span><span class="x">${esc(it.text)}</span>${it.map?`<a class="nav" href="${navQ(it.map)}" target="_blank" rel="noopener">↗ ניווט</a>`:'<span></span>'}</div>`).join(''):`<div class="pcs">${d.items.map((it,i)=>placeCard(it,d.date+'-'+i)).join('')}</div>`;
+    const uniq=[...new Set(d.items.filter(x=>x.map).map(x=>x.map))];
+    const all=uniq.length>1?`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(uniq[0])}&destination=${encodeURIComponent(uniq[uniq.length-1])}${uniq.length>2?'&waypoints='+encodeURIComponent(uniq.slice(1,-1).join('|')):''}&travelmode=transit`:'';
+    return `<article class="${cls}" id="d-${d.date}"><button class="day-toggle" onclick="tog('${d.date}')" aria-expanded="${open}"><div class="day-head"><div class="datebox"><div class="dow">${DOW[dt.getDay()]}</div><div class="num">${dt.getDate()}</div></div>
+    <div class="route"><h3>${d.icon} ${esc(d.title)}</h3><p>${esc(d.label)} · ${d.items.length} תחנות</p></div><span class="chev"></span></div>${ws}</button>
+    <div class="day-details ${MODE==='cards'?'cm':''}" ${open?'':'hidden'}>${w?`<div class="chips"><span class="badge">🌅 ${w.rise}</span><span class="badge">🌇 ${w.set}</span></div>`:''}${stops}
+    <div class="btns">${all?`<a class="btn wide" href="${all}" target="_blank" rel="noopener">🗺️ כל היום במפה</a>`:''}<a class="btn sec" href="${navQ(T.hotel.address)}" target="_blank" rel="noopener">🏨 למלון</a></div></div></article>`}).join('');
+}
+
+let P=store.get('ber-pack',{done:{},custom:[]});
+function items(){return [...T.checklist.map(c=>({...c,id:c.t})),...P.custom.map(t=>({t,i:'📌',id:'c:'+t,custom:1}))]}
+function renderPack(){const L=items(),only=$('#onlyLeft').checked,n=L.filter(x=>P.done[x.id]).length;
+  $('#packCount').textContent=`ארזתי ${n}/${L.length}`;$('#packBar').style.width=(L.length?n/L.length*100:0)+'%';
+  $('#gear').innerHTML=L.filter(x=>!only||!P.done[x.id]).map(x=>`<label class="g ${P.done[x.id]?'done':''}"><input type="checkbox" data-id="${esc(x.id)}" ${P.done[x.id]?'checked':''}><span class="gi">${x.i}</span><span class="gn">${esc(x.t)}</span>${x.custom?`<button class="rm" data-rm="${esc(x.t)}" aria-label="מחיקה">×</button>`:''}</label>`).join('')||'<p>הכל ארוז 🎉</p>';}
+$('#gear').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;P.done[id]=e.target.checked;store.set('ber-pack',P);renderPack()});
+$('#gear').addEventListener('click',e=>{const t=e.target.dataset.rm;if(!t)return;e.preventDefault();P.custom=P.custom.filter(x=>x!==t);delete P.done['c:'+t];store.set('ber-pack',P);renderPack()});
+$('#addForm').onsubmit=e=>{e.preventDefault();const v=$('#addInput').value.trim();if(v&&!P.custom.includes(v)){P.custom.push(v);store.set('ber-pack',P)}$('#addInput').value='';renderPack()};
+$('#onlyLeft').onchange=renderPack;$('#packReset').onclick=()=>{if(confirm('לאפס את כל הסימונים?')){P.done={};store.set('ber-pack',P);renderPack()}};
+
+let RATE=store.get('ber-fx',null);
+async function loadFx(){try{const r=await fetch('https://api.frankfurter.dev/v1/latest?from=EUR&to=ILS');if(r.ok){const j=await r.json();RATE={v:j.rates.ILS,d:j.date};store.set('ber-fx',RATE)}}catch(e){}renderFx()}
+function renderFx(){if(!RATE){$('#fxRate').textContent='אין שער כרגע';return}$('#fxRate').textContent=`1 EUR ≈ ${RATE.v.toFixed(3)} ILS · ${RATE.d.split('-').reverse().join('.')}`;
+  const a=parseFloat($('#fxAmt').value)||0,e2i=$('#fxDir').value==='e2i';$('#fxOut').textContent=e2i?`≈ ${(a*RATE.v).toFixed(2)} ₪`:`≈ ${(a/RATE.v).toFixed(2)} €`}
+$('#fxAmt').oninput=renderFx;$('#fxDir').onchange=renderFx;
+function renderClocks(){$('#tBer').textContent=hm('Europe/Berlin');$('#tIsr').textContent=hm('Asia/Jerusalem')}
+function renderStatic(){
+  $('#power').textContent=T.facts.power.text;$('#powerSrc').innerHTML=`מקור: <a href="${T.facts.power.url}" target="_blank" rel="noopener">${T.facts.power.src}</a>`;
+  $('#emerg').textContent=T.facts.emergency.text;$('#emergSrc').innerHTML=`מקור: <a href="${T.facts.emergency.url}" target="_blank" rel="noopener">${T.facts.emergency.src}</a>`;
+  $('#food').innerHTML=T.food.map(x=>`<li>${esc(x)}</li>`).join('');$('#principles').innerHTML=T.principles.map(x=>`<li>${esc(x)}</li>`).join('');
+  $('#credits').innerHTML=Object.entries(T.credits).map(([k,c])=>{const p=Object.values(T.places).find(x=>x.img===k);return `<li>${esc(p?p.name:k)}: <a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.a)}</a> · ${esc(c.l)}</li>`}).join('');
+  $('#extras').innerHTML=T.extras.map(x=>`<div class="stop"><span class="t">${x.icon}</span><span class="x">${esc(x.text)}</span>${x.map?`<a class="nav" href="${navQ(x.map)}" target="_blank" rel="noopener">↗ ניווט</a>`:'<span></span>'}</div>`).join('');
+}
+const WIDGET="// Berlin trip widget for Scriptable (small + medium). v5\n// Data: trip.json from SITE (cached for offline). Weather: Open-Meteo, no key. Photographic Brandenburg Gate background with offline fallback.\nconst SITE = \"https://berlin-trip-app.vercel.app/\";\nconst BER = { lat: 52.52, lon: 13.405 };\nconst FALLBACK = { start: \"2026-12-10T10:20:00+02:00\", end: \"2026-12-13T20:10:00+02:00\", days: [] };\n\nconst C = {\n  gold: new Color(\"#e7b65a\"), cream: new Color(\"#fbf3e6\"), soft: new Color(\"#fbf3e6\", 0.75),\n  glass: new Color(\"#ffffff\", 0.14)\n};\n\nconst fm = FileManager.local();\nconst dir = fm.documentsDirectory();\nconst cacheTrip = fm.joinPath(dir, \"berlin-trip.json\");\nconst cacheWx = fm.joinPath(dir, \"berlin-trip-weather.json\");\n\nfunction readCache(p) { try { return fm.fileExists(p) ? JSON.parse(fm.readString(p)) : null; } catch (e) { return null; } }\nasync function getJSON(url, p) {\n  try {\n    const r = new Request(url); r.timeoutInterval = 8;\n    const j = await r.loadJSON();\n    if (j && typeof j === \"object\" && !j.error) { fm.writeString(p, JSON.stringify({ at: Date.now(), data: j })); return { data: j, live: true, at: Date.now() }; }\n  } catch (e) {}\n  const c = readCache(p);\n  if (c && c.data) return { data: c.data, live: false, at: c.at };\n  if (c && c.days) return { data: c, live: false, at: 0 }; // cache written by the old widget version\n  return null;\n}\n\nconst WX = [[0, \"\\u2600\\ufe0f\", \"\\u05d1\\u05d4\\u05d9\\u05e8\"], [1, \"\\ud83c\\udf24\\ufe0f\", \"\\u05d1\\u05d4\\u05d9\\u05e8 \\u05d1\\u05e8\\u05d5\\u05d1\\u05d5\"], [2, \"\\u26c5\", \"\\u05de\\u05e2\\u05d5\\u05e0\\u05df \\u05d7\\u05dc\\u05e7\\u05d9\\u05ea\"], [3, \"\\u2601\\ufe0f\", \"\\u05de\\u05e2\\u05d5\\u05e0\\u05df\"], [48, \"\\ud83c\\udf2b\\ufe0f\", \"\\u05e2\\u05e8\\u05e4\\u05dc\"],\n  [57, \"\\ud83c\\udf26\\ufe0f\", \"\\u05d8\\u05e4\\u05d8\\u05d5\\u05e3\"], [67, \"\\ud83c\\udf27\\ufe0f\", \"\\u05d2\\u05e9\\u05dd\"], [77, \"\\ud83c\\udf28\\ufe0f\", \"\\u05e9\\u05dc\\u05d2\"], [82, \"\\ud83c\\udf27\\ufe0f\", \"\\u05de\\u05de\\u05d8\\u05e8\\u05d9\\u05dd\"], [86, \"\\ud83c\\udf28\\ufe0f\", \"\\u05de\\u05de\\u05d8\\u05e8\\u05d9 \\u05e9\\u05dc\\u05d2\"], [99, \"\\u26c8\\ufe0f\", \"\\u05e1\\u05d5\\u05e4\\u05ea \\u05e8\\u05e2\\u05de\\u05d9\\u05dd\"]];\nfunction wxInfo(code) { for (const [max, ico, txt] of WX) if (code <= max) return { ico, txt }; return { ico: \"\\ud83c\\udf21\\ufe0f\", txt: \"\" }; }\n\nfunction berlinNow(now) { return new Date(now.toLocaleString(\"en-US\", { timeZone: \"Europe/Berlin\" })); }\nfunction ymd(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, \"0\")}-${String(d.getDate()).padStart(2, \"0\")}`; }\n\nfunction flight(T) {\n  const d0 = (T.days || [])[0];\n  const it = d0 && d0.items.find(x => /BZ\\d+/.test(x.text));\n  if (!it) return { line: \"\\u2708\\ufe0f BZ272 \\u00b7 10.12 \\u00b7 10:20\", land: \"\" };\n  const [, m, dd] = d0.date.split(\"-\");\n  const land = (it.text.match(/\\u05e0\\u05d7\\u05d9\\u05ea\\u05d4 (\\d{1,2}:\\d{2})/) || [])[1];\n  return { line: `\\u2708\\ufe0f ${it.text.match(/BZ\\d+/)[0]} \\u00b7 ${+dd}.${+m} \\u00b7 ${it.time || \"\"}`.trim(), land: land ? `\\u05e0\\u05d7\\u05d9\\u05ea\\u05d4 ${land}` : \"\" };\n}\n\nfunction tripState(T, now) {\n  const s = new Date(T.start), e = new Date(T.end);\n  if (now < s) {\n    const ms = s - now, days = Math.ceil(ms / 864e5), hours = Math.max(Math.floor(ms / 36e5), 0);\n    if (ms < 864e5) return { phase: \"pre\", big: String(hours), unit: hours === 1 ? \"\\u05e9\\u05e2\\u05d4 \\u05dc\\u05d8\\u05d9\\u05e1\\u05d4\" : \"\\u05e9\\u05e2\\u05d5\\u05ea \\u05dc\\u05d8\\u05d9\\u05e1\\u05d4\" };\n    return { phase: \"pre\", big: String(days), unit: days === 1 ? \"\\u05d9\\u05d5\\u05dd \\u05dc\\u05d8\\u05d9\\u05e1\\u05d4\" : \"\\u05d9\\u05de\\u05d9\\u05dd \\u05dc\\u05d8\\u05d9\\u05e1\\u05d4\" };\n  }\n  if (now < e) {\n    const b = berlinNow(now), days = T.days || [];\n    const idx = days.findIndex(x => x.date === ymd(b)), day = days[idx];\n    const st = { phase: \"trip\", big: idx >= 0 ? String(idx + 1) : \"\\ud83c\\udde9\\ud83c\\uddea\", unit: idx >= 0 ? `\\u05d9\\u05d5\\u05dd ${idx + 1} \\u05de\\u05ea\\u05d5\\u05da ${days.length}` : \"\\u05d1\\u05d1\\u05e8\\u05dc\\u05d9\\u05df\", day };\n    if (day) {\n      const hm = b.getHours() * 60 + b.getMinutes();\n      st.next = day.items.filter(x => x.time).find(x => { const [h, m] = x.time.split(\":\"); return h * 60 + +m >= hm; });\n      st.rest = day.items.filter(x => !x.time).map(x => x.text);\n    }\n    return st;\n  }\n  return { phase: \"post\", big: \"\\ud83c\\udfe0\", unit: \"\\u05d4\\u05d8\\u05d9\\u05d5\\u05dc \\u05d4\\u05e1\\u05ea\\u05d9\\u05d9\\u05dd\" };\n}\n\n// Background: night-blue -> burgundy gradient with a Berlin skyline (Brandenburg Gate + TV tower), drawn as vectors.\nfunction background(W, H) {\n  const ctx = new DrawContext();\n  ctx.size = new Size(W, H); ctx.opaque = true; ctx.respectScreenScale = true;\n  const top = [13, 21, 48], mid = [92, 22, 34], bot = [155, 47, 58], N = 48;\n  for (let i = 0; i < N; i++) {\n    const t = i / (N - 1), a = t < 0.6 ? top : mid, z = t < 0.6 ? mid : bot, k = t < 0.6 ? t / 0.6 : (t - 0.6) / 0.4;\n    const c = a.map((v, j) => Math.round(v + (z[j] - v) * k));\n    ctx.setFillColor(new Color(\"#\" + c.map(v => v.toString(16).padStart(2, \"0\")).join(\"\")));\n    ctx.fillRect(new Rect(0, Math.floor(i * H / N), W, Math.ceil(H / N) + 1));\n  }\n  ctx.setFillColor(new Color(\"#ffffff\", 0.55));\n  [[.08, .1], [.22, .06], [.35, .16], [.5, .05], [.63, .12], [.78, .08], [.9, .18], [.15, .26], [.7, .24], [.44, .28]]\n    .forEach(([x, y], i) => { const r = i % 3 ? 1 : 1.6; ctx.fillEllipse(new Rect(x * W, y * H, r, r)); });\n  ctx.setFillColor(new Color(\"#08060c\", 0.78));\n  const bl = [[0, .8], [.06, .74], [.11, .82], [.17, .72], [.24, .78], [.31, .7], [.37, .76], [.44, .81], [.5, .73], [.57, .79],\n    [.64, .71], [.71, .77], [.79, .82], [.85, .75], [.92, .8], [1, .8]];\n  for (let i = 0; i < bl.length - 1; i++) ctx.fillRect(new Rect(bl[i][0] * W, bl[i][1] * H, (bl[i + 1][0] - bl[i][0]) * W + 1, H));\n  // warm windows\n  ctx.setFillColor(new Color(\"#e7b65a\", 0.45));\n  for (let i = 0; i < 26; i++) { const x = ((i * 37) % 100) / 100 * W, y = H * (0.84 + ((i * 13) % 12) / 100); ctx.fillRect(new Rect(x, y, 2, 2.5)); }\n  ctx.setFillColor(new Color(\"#08060c\", 0.82));\n  // Brandenburg Gate: medium only, far left under the weather. TV tower: in the empty band between text columns.\n  const small = W < 250;\n  const gw = 58, gx = W * 0.05, gy = H * 0.69;\n  if (!small) {\n    for (let i = 0; i < 6; i++) ctx.fillRect(new Rect(gx + i * (gw - 4) / 5, gy, 4, H));\n    ctx.fillRect(new Rect(gx - 3, gy - H * 0.035, gw + 6, H * 0.04));\n    ctx.fillRect(new Rect(gx + gw * 0.2, gy - H * 0.075, gw * 0.6, H * 0.045));\n    ctx.fillRect(new Rect(gx + gw * 0.4, gy - H * 0.11, gw * 0.2, H * 0.04));\n  }\n  const tx = small ? W * 0.13 : W * 0.655, sphY = H * (small ? 0.5 : 0.4), sr = H * 0.05;\n  const p = new Path();\n  p.move(new Point(tx - sr * 0.45, H)); p.addLine(new Point(tx - sr * 0.22, sphY)); p.addLine(new Point(tx + sr * 0.22, sphY));\n  p.addLine(new Point(tx + sr * 0.45, H)); p.closeSubpath();\n  ctx.addPath(p); ctx.fillPath();\n  ctx.fillEllipse(new Rect(tx - sr, sphY - sr, sr * 2, sr * 2));\n  ctx.fillRect(new Rect(tx - sr * 0.28, sphY - sr * 2.1, sr * 0.56, sr * 1.2));\n  ctx.fillRect(new Rect(tx - 1, sphY - sr * 3.8, 2, sr * 1.8));\n  ctx.setFillColor(new Color(\"#ff5a5a\", 0.9)); ctx.fillEllipse(new Rect(tx - 1.5, sphY - sr * 3.9, 3, 3));\n  for (let i = 0; i < 20; i++) { ctx.setFillColor(new Color(\"#000000\", 0.012 * i)); ctx.fillRect(new Rect(0, H * (0.5 + i * 0.025), W, H * 0.025 + 1)); }\n  return ctx.getImage();\n}\n\n// \"\\u200F\" (RIGHT-TO-LEFT MARK) makes iOS lay out each line as RTL even when it starts with a time or a Latin name.\nfunction txt(stack, s, font, color, shadow) {\n  const t = stack.addText(\"\\u200F\" + s); t.font = font; t.textColor = color || C.cream;\n  t.rightAlignText(); t.lineLimit = 1; t.minimumScaleFactor = 0.6;\n  if (shadow) { t.shadowColor = new Color(\"#000000\", 0.55); t.shadowRadius = 3; t.shadowOffset = new Point(0, 1); }\n  return t;\n}\nfunction rowRight(parent) { const r = parent.addStack(); r.layoutHorizontally(); r.centerAlignContent(); r.addSpacer(); return r; }\nfunction pill(parent, s, size) {\n  const p = parent.addStack(); p.backgroundColor = C.glass; p.cornerRadius = 8; p.setPadding(3, 8, 3, 8);\n  txt(p, s, Font.semiboldSystemFont(size), C.cream);\n  return p;\n}\n\nasync function photoBackground(W,H){\n  const file=fm.joinPath(dir,\"berlin-widget-gate-v4.jpg\");\n  let img=null;\n  try{if(fm.fileExists(file))img=fm.readImage(file)}catch(e){}\n  if(!img){try{const req=new Request(SITE+\"img/tor.jpg\");req.timeoutInterval=10;img=await req.loadImage();if(img)fm.writeImage(file,img)}catch(e){}}\n  if(!img)return background(W,H);\n  const ctx=new DrawContext();ctx.size=new Size(W,H);ctx.opaque=true;ctx.respectScreenScale=true;\n  const k=Math.max(W/img.size.width,H/img.size.height);\n  const dw=img.size.width*k,dh=img.size.height*k;\n  ctx.drawImageInRect(img,new Rect((W-dw)/2,(H-dh)/2,dw,dh));\n  // Single translucent full-image overlay: no overlapping vertical/horizontal strips.\n  ctx.setFillColor(new Color(\"#071323\",0.42));\n  ctx.fillRect(new Rect(0,0,W,H));\n  return ctx.getImage();\n}\nasync function build() {\n  const fam = config.widgetFamily || \"medium\";\n  const trip = await getJSON(SITE + \"trip.json\", cacheTrip);\n  const T = trip ? trip.data : FALLBACK;\n  const wxUrl = `https://api.open-meteo.com/v1/forecast?latitude=${BER.lat}&longitude=${BER.lon}&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=Europe%2FBerlin&forecast_days=7`;\n  const wxr = await getJSON(wxUrl, cacheWx);\n  const wx = wxr && Date.now() - (wxr.at || 0) < 6 * 36e5 ? wxr.data : null; // never show weather older than 6h\n  const now = new Date(), st = tripState(T, now), fl = flight(T);\n  const small = fam === \"small\";\n\n  const w = new ListWidget();\n  w.url = SITE;\n  w.backgroundImage = await photoBackground(small ? 170 : 364, 170);\n  w.setPadding(12, 14, 12, 14);\n\n  const head = w.addStack(); head.layoutHorizontally(); head.centerAlignContent();\n  if (wx && wx.current) txt(head, `${wxInfo(wx.current.weather_code).ico} ${Math.round(wx.current.temperature_2m)}\\u00b0`, Font.semiboldSystemFont(small ? 12 : 13), C.cream, true);\n  head.addSpacer();\n  txt(head, \"\\u05d1\\u05e8\\u05dc\\u05d9\\u05df \\ud83c\\udf84\", Font.boldRoundedSystemFont(small ? 14 : 15), C.gold, true);\n\n  const title = st.phase === \"trip\" && st.day ? st.day.title : st.unit;\n  if (small) {\n    w.addSpacer();\n    const dayN = st.phase === \"trip\" && st.day ? `\\u05d9\\u05d5\\u05dd ${st.big}` : st.big;\n    txt(rowRight(w), dayN, Font.heavyRoundedSystemFont(st.phase === \"trip\" ? 30 : 46), C.gold, true);\n    txt(rowRight(w), title, Font.boldSystemFont(13), C.cream, true);\n    w.addSpacer(6);\n    if (st.phase === \"pre\") pill(rowRight(w), `${fl.line.replace(/^\\u2708\\ufe0f /, \"\")} \\u2708\\ufe0f`, 10);\n    else if (st.phase === \"trip\" && st.next) pill(rowRight(w), `${st.next.time} \\u00b7 ${st.next.text.split(/[,(]/)[0].trim()}`, 10);\n    else if (st.phase === \"trip\" && st.rest && st.rest.length) pill(rowRight(w), st.rest[0].split(/[,(]/)[0].trim(), 10);\n    if (trip && !trip.live) { w.addSpacer(2); txt(rowRight(w), \"\\u05dc\\u05d0 \\u05de\\u05e7\\u05d5\\u05d5\\u05df \\u00b7 \\u05e0\\u05ea\\u05d5\\u05e0\\u05d9\\u05dd \\u05e9\\u05de\\u05d5\\u05e8\\u05d9\\u05dd\", Font.systemFont(8), C.soft); }\n  } else {\n    w.addSpacer(6);\n    const body = w.addStack(); body.layoutHorizontally(); body.topAlignContent();\n    const L = body.addStack(); L.layoutVertically(); L.size = new Size(190, 0);\n    const line = (s, f, c) => txt(rowRight(L), s, f || Font.systemFont(11), c || C.cream, true);\n    if (st.phase === \"pre\") {\n      line(\"\\u05d8\\u05d9\\u05d5\\u05dc \\u05d7\\u05d5\\u05e8\\u05e3 \\u05d1\\u05d1\\u05e8\\u05dc\\u05d9\\u05df\", Font.boldSystemFont(12), C.cream);\n      line(\"10\\u201313.12.2026\", Font.semiboldSystemFont(13), C.cream);\n      line(\"\\u2708\\ufe0f BZ272 \\u00b7 10:20\", Font.semiboldSystemFont(11), C.soft);\n    } else if (st.phase === \"trip\" && st.day) {\n      line(st.next ? \"\\u05d4\\u05d1\\u05d0 \\u05d1\\u05ea\\u05d5\\u05e8, \\u05d5\\u05d1\\u05d4\\u05de\\u05e9\\u05da \\u05d4\\u05d9\\u05d5\\u05dd\" : \"\\u05d4\\u05d9\\u05d5\\u05dd\", Font.semiboldSystemFont(11), C.soft);\n      [st.next ? `${st.next.time} ${st.next.text}` : null, ...(st.rest || [])].filter(Boolean).slice(0, 3).forEach(s => line(s));\n    } else line(\"\\u05e0\\u05e9\\u05de\\u05d7 \\u05dc\\u05d8\\u05d9\\u05d5\\u05dc \\u05d4\\u05d1\\u05d0 \\u2728\", Font.systemFont(12));\n    if (wx && wx.daily && st.phase === \"trip\") {\n      const k = wx.daily.time.indexOf(ymd(berlinNow(now)));\n      if (k >= 0) { L.addSpacer(3); line(`\\u05d4\\u05d9\\u05d5\\u05dd \\u05d1\\u05d1\\u05e8\\u05dc\\u05d9\\u05df: ${wxInfo(wx.daily.weather_code[k]).txt}, \\u05d1\\u05d9\\u05df ${Math.round(wx.daily.temperature_2m_min[k])}\\u00b0 \\u05dc\\u05be${Math.round(wx.daily.temperature_2m_max[k])}\\u00b0`, Font.systemFont(10), C.soft); }\n    }\n    body.addSpacer();\n    const R = body.addStack(); R.layoutVertically();\n    txt(rowRight(R), st.big, Font.heavyRoundedSystemFont(st.phase === \"trip\" ? 38 : 50), C.gold, true);\n    txt(rowRight(R), title, Font.boldSystemFont(13), C.cream, true);\n    w.addSpacer();\n    const foot = w.addStack(); foot.layoutHorizontally(); foot.centerAlignContent();\n    if (trip && !trip.live) txt(foot, \"\\u05dc\\u05d0 \\u05de\\u05e7\\u05d5\\u05d5\\u05df \\u00b7 \\u05e0\\u05ea\\u05d5\\u05e0\\u05d9\\u05dd \\u05e9\\u05de\\u05d5\\u05e8\\u05d9\\u05dd\", Font.systemFont(9), C.soft);\n    foot.addSpacer();\n    if (st.phase === \"pre\") pill(foot, fl.land ? `${fl.line} \\u00b7 ${fl.land}` : fl.line, 10);\n    else if (st.phase === \"trip\") pill(foot, st.unit, 10);\n  }\n  w.refreshAfterDate = new Date(Date.now() + (st.phase === \"trip\" ? 15 : 60) * 60 * 1000);\n  return { w, small };\n}\n\nconst { w, small } = await build();\nif (config.runsInWidget) Script.setWidget(w);\nelse if (small) await w.presentSmall();\nelse await w.presentMedium();\nScript.complete();\n";
+$('#copyWidget').onclick=()=>{navigator.clipboard.writeText(WIDGET).then(()=>toast('הקוד הועתק ✓'),()=>{location.href='widget.html'})};
+
+const VIEWS=['today','route','packing','info'];
+function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'today';
+  $$('.view').forEach(x=>x.hidden=x.dataset.view!==v);
+  $$('.quick-nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  scrollTo({top:0})}
+addEventListener('hashchange',route);
+const TH=['auto','light','dark'],THL={auto:'◐ אוטומטי',light:'☀︎ בהיר',dark:'☾ כהה'};
+function setTheme(t){document.documentElement.dataset.theme=t;$('#themeBtn').textContent=THL[t];store.set('ber-theme',t)}
+$('#themeBtn').onclick=()=>setTheme(TH[(TH.indexOf(document.documentElement.dataset.theme)+1)%3]);
+$('#shareBtn').onclick=async()=>{const u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:'ברלין 🇩🇪',url:u});else{await navigator.clipboard.writeText(u);toast('הקישור הועתק ✓')}}catch(e){}};
+$('#refreshBtn').onclick=()=>{loadWx();loadFx();toast('מרענן…')};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{$('#offlineStatus').textContent='מצב לא מקוון לא זמין בדפדפן הזה'});
+
+setTheme(store.get('ber-theme','auto'));$$('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===MODE)));renderHero();renderNow();renderHotel();renderDays();renderPack();renderStatic();renderClocks();route();
+if(W)renderWx();if(RATE)renderFx();loadWx();loadFx();
+setInterval(()=>{renderHero();renderClocks()},1000);setInterval(renderNow,60000);setInterval(loadWx,30*60000);
+</script></body></html>

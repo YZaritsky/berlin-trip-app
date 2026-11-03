@@ -1,0 +1,537 @@
+{
+ "title": "ברלין 10–13.12.2026",
+ "start": "2026-12-10T10:20:00+02:00",
+ "end": "2026-12-13T20:10:00+02:00",
+ "tz": "Europe/Berlin",
+ "hotel": {
+  "name": "Limehome Berlin Klosterstraße",
+  "address": "Klosterstraße 62, 10179 Berlin",
+  "notes": [
+   "צ׳ק־אין מ־15:00",
+   "Queen Room",
+   "אין קבלה: צ׳ק־אין מקוון מראש + תעודה מזהה",
+   "צ׳ק־אאוט עד 11:00 (מומלץ 10:15)"
+  ],
+  "lat": 52.517,
+  "lon": 13.4113
+ },
+ "days": [
+  {
+   "date": "2026-12-10",
+   "label": "חמישי 10.12",
+   "title": "נחיתה ומיטה",
+   "items": [
+    {
+     "time": "10:20",
+     "text": "טיסה BZ272 תל אביב → ברלין (BER), נחיתה 13:50",
+     "map": "Berlin Brandenburg Airport BER",
+     "tz": "+02:00"
+    },
+    {
+     "time": "15:00",
+     "text": "צ׳ק־אין ב־Limehome Klosterstraße",
+     "map": "Klosterstraße 62, 10179 Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "Nikolaiviertel",
+     "map": "Nikolaiviertel Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "Rotes Rathaus",
+     "map": "Rotes Rathaus Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "Alexanderplatz",
+     "map": "Alexanderplatz Berlin",
+     "tz": "+01:00"
+    }
+   ],
+   "icon": "✈️"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "שישי 11.12",
+   "title": "המרכז הקלאסי",
+   "items": [
+    {
+     "text": "Brandenburger Tor",
+     "map": "Brandenburger Tor Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "כיפת הרייכסטאג (רק אם נרשמים מראש)",
+     "map": "Reichstag dome Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "Tiergarten ו־Siegessäule",
+     "map": "Siegessäule Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "שוק כריסמס Charlottenburg",
+     "map": "Weihnachtsmarkt Schloss Charlottenburg",
+     "tz": "+01:00"
+    },
+    {
+     "time": "19:30",
+     "text": "אופציה: מופע BLINDED by DELIGHT (לא הוזמן)",
+     "map": "BLINDED by DELIGHT Berlin",
+     "tz": "+01:00"
+    }
+   ],
+   "icon": "🏛️"
+  },
+  {
+   "date": "2026-12-12",
+   "label": "שבת 12.12",
+   "title": "ספרה, גרפיטי ושווקים",
+   "items": [
+    {
+     "text": "Humboldt Forum וגדות השפרה",
+     "map": "Humboldt Forum Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "East Side Gallery",
+     "map": "East Side Gallery Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "שוק ימי־הביניים ב־RAW",
+     "map": "RAW-Gelände Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "text": "שוק Lucia ב־Kulturbrauerei",
+     "map": "Lucia Weihnachtsmarkt Kulturbrauerei",
+     "tz": "+01:00"
+    },
+    {
+     "text": "שוק Gendarmenmarkt",
+     "map": "Gendarmenmarkt Weihnachtsmarkt Berlin",
+     "tz": "+01:00"
+    }
+   ],
+   "icon": "🎨"
+  },
+  {
+   "date": "2026-12-13",
+   "label": "ראשון 13.12",
+   "title": "בוקר קליל וחזרה",
+   "items": [
+    {
+     "text": "ארוחת בוקר",
+     "map": "breakfast near Klosterstraße 62 Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "time": "10:15",
+     "text": "צ׳ק־אאוט (עד 11:00)",
+     "map": "Klosterstraße 62, 10179 Berlin",
+     "tz": "+01:00"
+    },
+    {
+     "time": "10:30",
+     "text": "יציאה לכיוון BER",
+     "map": "Berlin Brandenburg Airport BER",
+     "tz": "+01:00"
+    },
+    {
+     "time": "14:50",
+     "text": "טיסה BZ271 ברלין → תל אביב, נחיתה 20:10 (שעון ישראל)",
+     "map": "Berlin Brandenburg Airport BER",
+     "tz": "+01:00"
+    }
+   ],
+   "icon": "🧳"
+  }
+ ],
+ "food": [
+  "תפריט טבעוני מוקפד: בלי שום, חריף, כוסברה, חיקויי בשר מעובדים, בצל חי, טחינה ועוד. לשאול על המרכיבים לפני הזמנה.",
+  "לחפש מקומות עם מנה טבעונית מתאימה לצד אוכל בשרי."
+ ],
+ "principles": [
+  "שווקי כריסמס הם המטרה המרכזית",
+  "יום ראשון קליל",
+  "בלי אנדרטאות שואה",
+  "תצפיות ומופע רצויים"
+ ],
+ "checklist": [
+  {
+   "t": "דרכונים / תעודה מזהה",
+   "i": "🛂"
+  },
+  {
+   "t": "צ׳ק־אין מקוון ל־Limehome",
+   "i": "🏨"
+  },
+  {
+   "t": "כרטיסי טיסה BZ272 / BZ271",
+   "i": "🎫"
+  },
+  {
+   "t": "הרשמה לכיפת הרייכסטאג (אם רוצים)",
+   "i": "🏛️"
+  },
+  {
+   "t": "מעילים, כפפות, כובע, צעיף",
+   "i": "🧥"
+  },
+  {
+   "t": "נעליים נוחות להליכה",
+   "i": "🥾"
+  },
+  {
+   "t": "מטען + סוללה ניידת",
+   "i": "🔋"
+  },
+  {
+   "t": "כרטיס אשראי / מעט מזומן ביורו",
+   "i": "💳"
+  },
+  {
+   "t": "חטיפים טבעוניים מתאימים",
+   "i": "🥜"
+  },
+  {
+   "t": "ביטוח נסיעות",
+   "i": "🩺"
+  }
+ ],
+ "note": "שעות מופיעות רק כשנקבעו (טיסות, צ׳ק־אין/אאוט, מופע). שאר הסדר הוא הצעה גמישה.",
+ "extras": [
+  {
+   "text": "מגדל הטלוויזיה (Fernsehturm)",
+   "map": "Berliner Fernsehturm",
+   "icon": "🗼"
+  },
+  {
+   "text": "Apple Store",
+   "map": "Apple Store Berlin",
+   "icon": "🍏"
+  },
+  {
+   "text": "גיימינג",
+   "map": null,
+   "icon": "🎮"
+  },
+  {
+   "text": "ALIZÉ (אופציה)",
+   "map": "ALIZÉ Berlin",
+   "icon": "✨"
+  }
+ ],
+ "site": "https://berlin-trip-app.vercel.app/",
+ "facts": {
+  "power": {
+   "text": "230V · 50Hz · שקעים Type C ו־Type F (תקע אירופי עגול).",
+   "src": "ADAC",
+   "url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/deutschland/wissenswertes/"
+  },
+  "emergency": {
+   "text": "112 אמבולנס וכיבוי אש · 110 משטרה. השיחה חינמית.",
+   "src": "Handbook Germany",
+   "url": "https://handbookgermany.de/en/emergencies"
+  }
+ },
+ "places": {
+  "Berlin Brandenburg Airport BER": {
+   "name": "Flughafen BER",
+   "img": "ber",
+   "icon": "✈️",
+   "cat": "טיסה ותחבורה",
+   "kind": "logistics",
+   "desc": "נמל התעופה הבינלאומי של ברלין, בשנפלד, כ־18 ק״מ דרומית־מזרחית למרכז העיר.",
+   "why": "כאן מתחיל ונגמר הטיול. כדאי להשאיר מרווח זמן לנסיעה בין המרכז לשדה.",
+   "dur": null,
+   "cost": null,
+   "wiki": "https://en.wikipedia.org/wiki/Berlin_Brandenburg_Airport"
+  },
+  "Klosterstraße 62, 10179 Berlin": {
+   "name": "Limehome Berlin Klosterstraße",
+   "img": null,
+   "icon": "🏨",
+   "cat": "לינה",
+   "kind": "logistics",
+   "desc": "הבסיס שלנו לשלושה לילות, ברובע מיטה, במרחק הליכה מ־Alexanderplatz ומ־Nikolaiviertel.",
+   "why": "אין קבלה: עושים צ׳ק־אין מקוון מראש ושומרים את פרטי הכניסה מהמייל בטלפון.",
+   "dur": null,
+   "cost": null
+  },
+  "Nikolaiviertel Berlin": {
+   "name": "Nikolaiviertel",
+   "img": "nikolai",
+   "icon": "🏘️",
+   "cat": "רובע היסטורי",
+   "desc": "הרובע העתיק של ברלין, שנוסד בסביבות שנת 1200. יחד עם Cölln הוא הלב ההיסטורי המשוחזר של העיר, חמש דקות מ־Alexanderplatz.",
+   "why": "סמטאות קטנות ושקטות ממש ליד המלון: טיול ערב רגוע ראשון בעיר, בלי תכנון ובלי כרטיסים.",
+   "more": "במרכז הרובע עומדת כנסיית ניקולאי (Nikolaikirche), שעל שמה נקרא הרובע.",
+   "dur": "30–45 דק׳",
+   "cost": "חינם · מרחב ציבורי",
+   "wiki": "https://en.wikipedia.org/wiki/Nikolaiviertel"
+  },
+  "Rotes Rathaus Berlin": {
+   "name": "Rotes Rathaus",
+   "img": "rathaus",
+   "icon": "🏛️",
+   "cat": "אדריכלות",
+   "desc": "״בית העירייה האדום״ של ברלין, ליד Alexanderplatz. כאן יושבים ראש העיר וממשלת מדינת ברלין (הסנאט).",
+   "why": "בניין לבנים אדום מרשים בדיוק על הדרך בין המלון ל־Alexanderplatz. עצירה קצרה לתמונה.",
+   "dur": "10–15 דק׳ מבחוץ",
+   "cost": "חינם מבחוץ",
+   "wiki": "https://en.wikipedia.org/wiki/Rotes_Rathaus"
+  },
+  "Alexanderplatz Berlin": {
+   "name": "Alexanderplatz",
+   "img": "alex",
+   "icon": "🕰️",
+   "cat": "כיכר עירונית",
+   "desc": "כיכר גדולה ומרכז תחבורה במרכז ברלין, הקרויה על שם הצאר הרוסי אלכסנדר הראשון. מגדל הטלוויזיה (Fernsehturm) עומד ממש לידה.",
+   "why": "שעון העולם (Weltzeituhr) בכיכר הוא מקום מפגש ותמונה זוגית קלאסית, ומשם רואים את המגדל מקרוב.",
+   "dur": "20–30 דק׳",
+   "cost": "חינם · מרחב ציבורי",
+   "wiki": "https://en.wikipedia.org/wiki/Alexanderplatz"
+  },
+  "Brandenburger Tor Berlin": {
+   "name": "Brandenburger Tor",
+   "img": "tor",
+   "icon": "🏛️",
+   "cat": "סמל העיר",
+   "desc": "שער ניאו־קלאסי מהמאה ה־18 ואחד מסמליה המוכרים ביותר של גרמניה. נבנה בשנים 1788–1791 בהוראת המלך פרידריך וילהלם השני.",
+   "why": "התמונה הזוגית של הטיול ופתיחה טבעית ליום, ומשם הליכה קצרה לרייכסטאג ולטירגרטן.",
+   "dur": "20–30 דק׳",
+   "cost": "חינם · מרחב ציבורי",
+   "wiki": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+  },
+  "Reichstag dome Berlin": {
+   "name": "Reichstagskuppel",
+   "img": "reichstag",
+   "icon": "🔭",
+   "cat": "תצפית",
+   "desc": "בניין הרייכסטאג הוא מושב הבונדסטאג, הפרלמנט הגרמני. כיפת הזכוכית ומרפסת הגג פתוחות לציבור, עם תצפית על רובע הממשל ועל אתרי העיר.",
+   "why": "תצפית חינמית ומרשימה על ברלין, בדיוק לפי העיקרון ״תצפיות רצויות״.",
+   "more": "כניסה כל רבע שעה, כניסה אחרונה 21:45. ההרשמה דורשת שם מלא ותאריך לידה לכל משתתף, ובכניסה מציגים תעודה מזהה מקורית. בלי הרשמה מראש: מרכז השירות ליד הבניין מנפיק אישורים לפחות שעתיים מראש, אם נשארו מקומות.",
+   "dur": "60–90 דק׳ כולל בידוק",
+   "cost": "חינם · חובה הרשמה מראש",
+   "src": {
+    "label": "Bundestag",
+    "url": "https://www.bundestag.de/en/visittheBundestag/dome/registration-245686"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Reichstag_building"
+  },
+  "Siegessäule Berlin": {
+   "name": "Siegessäule · Tiergarten",
+   "img": "sieges",
+   "pos": "50% 12%",
+   "icon": "🌳",
+   "cat": "פארק ותצפית",
+   "desc": "עמוד הניצחון במרכז הטירגרטן, מהפארקים העירוניים הגדולים בגרמניה. 285 מדרגות לולייניות מובילות לתצפית בגובה כ־51 מטר.",
+   "why": "הליכה בפארק מהשער אל העמוד, ותצפית לשניים למי שמוכן לטפס.",
+   "more": "פתוח כל יום 9:30–17:30. אין מעלית ואין שירותים. משלמים במזומן בלבד, בקופה שבבסיס העמוד.",
+   "dur": "1–1.5 שעות",
+   "cost": "€4.50 לאדם · מזומן בלבד",
+   "src": {
+    "label": "visitBerlin",
+    "url": "https://www.visitberlin.de/de/siegessaeule-berlin"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Victory_Column_(Berlin)"
+  },
+  "Weihnachtsmarkt Schloss Charlottenburg": {
+   "name": "Weihnachtsmarkt am Schloss Charlottenburg",
+   "img": "charlottenburg",
+   "icon": "🎄",
+   "cat": "שוק כריסמס",
+   "desc": "שוק חג המולד מול ארמון שרלוטנבורג הבארוקי, עם יותר מ־100 דוכנים בגני הארמון. עם רדת החשכה מוקרן מופע אורות על חזית הארמון.",
+   "why": "שוק עם תפאורה של ארמון מואר. מתאים במיוחד לערב זוגי ראשון בשווקים.",
+   "more": "פתוח 23.11–27.12.2026. שישי 12:00–22:00.",
+   "dur": "1.5–2 שעות",
+   "cost": "כניסה חינם",
+   "src": {
+    "label": "visitBerlin",
+    "url": "https://www.visitberlin.de/de/weihnachtsmarkt-am-schloss-charlottenburg-berlin"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Charlottenburg_Palace"
+  },
+  "BLINDED by DELIGHT Berlin": {
+   "name": "Friedrichstadt-Palast",
+   "img": "palast",
+   "icon": "🎭",
+   "cat": "מופע ערב",
+   "desc": "ה־Grand Show הנוכחית של Friedrichstadt-Palast, תיאטרון הרוויו ברחוב פרידריך במיטה.",
+   "why": "ערב חגיגי לשניים, בדיוק לפי העיקרון ״מופע רצוי״. עדיין לא הוזמן.",
+   "dur": "לבדיקה",
+   "cost": "לבדיקה · משתנה לפי תאריך ומקום",
+   "src": {
+    "label": "palast.berlin",
+    "url": "https://www.palast.berlin/preise-saalplan"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Friedrichstadt-Palast"
+  },
+  "Humboldt Forum Berlin": {
+   "name": "Humboldt Forum",
+   "img": "humboldt",
+   "icon": "🏛️",
+   "cat": "מוזיאון",
+   "desc": "מוזיאון לתרבות ולאמנות בארמון ברלין המשוחזר שבאי המוזיאונים, ובו האוספים הלא־אירופיים של מוזיאוני ברלין.",
+   "why": "מתחילים את היום בחום. חלק מהתערוכות בכניסה חופשית, ומרפסת הגג משקיפה על העיר והשפרה.",
+   "more": "פתוח רביעי–שני 10:30–18:30, סגור בימי שלישי. בכניסה חופשית: Schlosskeller, Skulpturensaal, Videopanorama ועוד. מרפסת הגג: €3.",
+   "dur": "1–2 שעות",
+   "cost": "חלק חינם · תערוכות מרכזיות €9",
+   "src": {
+    "label": "Humboldt Forum",
+    "url": "https://www.humboldtforum.org/de/besuch/preise-und-tickets/"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Humboldt_Forum"
+  },
+  "East Side Gallery Berlin": {
+   "name": "East Side Gallery",
+   "img": "esg",
+   "icon": "🎨",
+   "cat": "אמנות רחוב",
+   "desc": "הקטע הארוך ביותר ששרד מחומת ברלין, כ־1.3 ק״מ לאורך השפרה. 118 אמנים מ־21 מדינות ציירו עליו אחרי נפילת החומה.",
+   "why": "הליכה לאורך הנהר עם עשרות קירות צבעוניים לתמונות, ומשם קרוב ל־RAW.",
+   "more": "פתוח מסביב לשעון. תחנה קרובה: Warschauer Straße.",
+   "dur": "45–60 דק׳",
+   "cost": "כניסה חינם",
+   "src": {
+    "label": "Stiftung Berliner Mauer",
+    "url": "https://www.stiftung-berliner-mauer.de/de/east-side-gallery/besuch/karte"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/East_Side_Gallery"
+  },
+  "RAW-Gelände Berlin": {
+   "name": "Historischer Weihnachtsmarkt · RAW",
+   "img": "raw",
+   "icon": "🏰",
+   "cat": "שוק כריסמס",
+   "desc": "מתחם תרבות ובילוי בפרידריכסהיין, במוסך רכבות ישן. בעונת החגים הוא הופך לכפר ימי־ביניים עם בעלי מלאכה, להטוטנים ופינות אש.",
+   "why": "חוויה אחרת מהשווקים הקלאסיים: אווירה מחוספסת, אש ומשקאות חמים. כמה דקות הליכה מ־East Side Gallery.",
+   "more": "שבת 12:00–23:00. ימי חול 15:00–22:00 (שישי עד 23:00). פתוח עד 22.12.2026.",
+   "dur": "1–1.5 שעות",
+   "cost": "€4 לאדם בשבת",
+   "src": {
+    "label": "visitBerlin",
+    "url": "https://www.visitberlin.de/de/weihnachtsmarkt-historischer-weihnachtsmarkt-RAW-berlin"
+   },
+   "wiki": "https://de.wikipedia.org/wiki/RAW-Friedrichshain"
+  },
+  "Lucia Weihnachtsmarkt Kulturbrauerei": {
+   "name": "Lucia Weihnachtsmarkt · Kulturbrauerei",
+   "img": "lucia",
+   "icon": "🕯️",
+   "cat": "שוק כריסמס",
+   "desc": "שוק חג מולד בסגנון סקנדינבי בחצרות של מבשלת בירה מהמאה ה־19 בפרנצלאואר ברג, שהיום היא מתחם תרבות.",
+   "why": "חצרות לבנים, אורות חמימים ומדורות: השוק האינטימי ביותר ברשימה, מושלם לשעות הערב.",
+   "more": "פתוח 23.11–22.12.2026. בסופי שבוע 13:00–22:00.",
+   "dur": "כשעה",
+   "cost": "כניסה חינם",
+   "src": {
+    "label": "Lucia Weihnachtsmarkt",
+    "url": "https://www.lucia-weihnachtsmarkt.de/visit"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Kulturbrauerei"
+  },
+  "Gendarmenmarkt Weihnachtsmarkt Berlin": {
+   "name": "WeihnachtsZauber Gendarmenmarkt",
+   "img": "gendarmen",
+   "icon": "✨",
+   "cat": "שוק כריסמס",
+   "desc": "הכיכר שבין בית הקונצרטים לכנסייה הצרפתית ולכנסייה הגרמנית. בעונת החגים יש בה שוק עם אומנות, במה והופעות, ואוכל באוהלים מחוממים.",
+   "why": "השוק המהודר בעיר וסיום חגיגי לשבת. הבמה והאוהלים המחוממים טובים לערב קר.",
+   "more": "שישי–שבת 11:00–23:00. הכניסה החינמית (שני–שישי 11:00–14:00) לא חלה בשבת.",
+   "dur": "1–1.5 שעות",
+   "cost": "€2 לאדם",
+   "src": {
+    "label": "WeihnachtsZauber",
+    "url": "https://www.weihnachtsmarkt-berlin.de/faq"
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Gendarmenmarkt"
+  },
+  "breakfast near Klosterstraße 62 Berlin": {
+   "name": "ליד המלון",
+   "img": null,
+   "icon": "☕",
+   "cat": "ארוחה",
+   "desc": "בוקר אחרון ורגוע ליד המלון, לפני הצ׳ק־אאוט והנסיעה לשדה.",
+   "why": "לבחור מקום עם מנה טבעונית מתאימה ולשאול על המרכיבים לפני ההזמנה.",
+   "dur": "45–60 דק׳",
+   "cost": "לבדיקה"
+  }
+ },
+ "credits": {
+  "ber": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "u": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_Terminal_1.jpg"
+  },
+  "nikolai": {
+   "a": "Fernando Pascullo",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Blue_Hour_in_Berlin.jpg"
+  },
+  "rathaus": {
+   "a": "Ralf Roletschek (talk)",
+   "l": "GFDL 1.2",
+   "u": "https://commons.wikimedia.org/wiki/File:2009-07-26-berlin-by-RalfR-36.jpg"
+  },
+  "alex": {
+   "a": "Kemmi.1 (Stefan Kemmerling)",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:DSC_3226_Urania-Weltzeituhr_Berlin_I.jpg"
+  },
+  "tor": {
+   "a": "Thomas Wolf, www.foto-tw.de",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+  },
+  "reichstag": {
+   "a": "Matthew Field (edit: Waugsberg)",
+   "l": "GFDL 1.2",
+   "u": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg"
+  },
+  "sieges": {
+   "a": "Taxiarchos228",
+   "l": "FAL",
+   "u": "https://commons.wikimedia.org/wiki/File:Berlin_-_Siegess%C3%A4ule1.jpg"
+  },
+  "charlottenburg": {
+   "a": "Leonhard Lenz",
+   "l": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Christmas_market_Schloss_Charlottenburg_Berlin-Charlottenburg_2024-12-23_37.jpg"
+  },
+  "palast": {
+   "a": "FriedrichstadtPalast",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Friedrichstadt-Palast_aussen.jpg"
+  },
+  "humboldt": {
+   "a": "Fridolin freudenfett",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Humboldt_Forum_Foyer-002.jpg"
+  },
+  "esg": {
+   "a": "Lklundin",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Segment_with_Graffiti_of_the_Berlin_Wall_(3_of_4)_(cropped).jpg"
+  },
+  "raw": {
+   "a": "Mikado59",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:RAW_Berlin_Tor1.jpg"
+  },
+  "lucia": {
+   "a": "Leonhard Lenz",
+   "l": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Christmas_market_Lucia_Kulturbrauerei_Berlin-Prenzlauer_Berg_2024-12-22_09.jpg"
+  },
+  "gendarmen": {
+   "a": "Andreas Trojak",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Weihnachtszauber-Gendarmenmarkt-Berlin2016-Weihnachtsmarkt.jpg"
+  }
+ }
+}
